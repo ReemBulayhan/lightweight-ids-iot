@@ -1,6 +1,6 @@
-# Lightweight Multi-Class Intrusion Detection Across Enterprise and IoT Traffic: A Leakage-Aware Merged Benchmark
+# Merging CICIDS2017 and CIC-IoT2023: A Leakage-Aware Benchmark and Evaluation of Lightweight Multi-Class Intrusion Detection
 
-Code, trained models and results of the master's thesis *Development of Lightweight Deep Learning Architectures for Multi-Attack Prediction in IoT and Drone Systems* (Imam Mohammad Ibn Saud Islamic University) and of the related journal manuscript.
+Code, trained models and results of the study *Merging CICIDS2017 and CIC-IoT2023: A Leakage-Aware Benchmark and Evaluation of Lightweight Multi-Class Intrusion Detection* (Imam Mohammad Ibn Saud Islamic University).
 
 The study builds a leakage-aware merged benchmark from CICIDS2017 (enterprise) and CIC-IoT2023 (IoT), which share no feature names, and uses it to evaluate a compact reference model. The two datasets are aligned through thirteen semantically paired features and an eight-class taxonomy (BENIGN, Botnet, BruteForce, DDoS, DoS, PortScan, Spoofing, WebAttack). Duplicate feature vectors are removed before splitting, so that no test vector occurs in the training data.
 
@@ -33,7 +33,7 @@ Values over three seeds are mean ± standard deviation; "tuned" means per-class 
 | Cross-dataset transfer (13 features, 7 classes) | Macro F1 drops by 93% to 97% |
 | Dataset-of-origin test (XGBoost on the 13 features) | 100.0% accuracy, unchanged after per-domain alignment |
 
-The full results are reported in the thesis and the manuscript. The JSON files in [`results/`](results/) contain the per-run values of notebooks 04 to 08.
+The full results are reported in the manuscript. The JSON files in [`results/`](results/) contain the per-run values of notebooks 04 to 08.
 
 ## Repository structure
 
@@ -107,16 +107,14 @@ The datasets are not included. They are available from the Canadian Institute fo
 The notebooks were run on Google Colab (GPU runtimes for training, CPU runtimes for quantization, the classical baselines and latency) and read and write Google Drive paths of the form `/content/drive/MyDrive/Thesis/outputs_v3/`. To run them elsewhere, change the path constants in the first code cell of each notebook. Training notebooks save a checkpoint after every epoch and resume after an interruption. Notebooks 23 to 26 install `tf_keras` and `tensorflow-model-optimization` in their first cell.
 
 ```bash
-git clone https://github.com/ReemBulayhan/lightweight-ids-iot-uav.git
-cd lightweight-ids-iot-uav
+git clone https://github.com/ReemBulayhan/lightweight-ids-iot.git
+cd lightweight-ids-iot
 pip install -r requirements.txt
 ```
 
-## Author
+## Authors
 
-Reem Bulayhan Bandar Almutairi, M.Sc. in Artificial Intelligence, Imam Mohammad Ibn Saud Islamic University
-
-Supervisor: Dr. Mostafa Ibrahim
+Reem Bulayhan Bandar Almutairi and Mostafa Ibrahim, Department of Computer Science, Imam Mohammad Ibn Saud Islamic University
 
 ## License
 
