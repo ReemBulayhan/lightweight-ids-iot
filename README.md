@@ -86,6 +86,7 @@ Configurations: `config1_merged` (13 unified features, 8 classes), `config2_cici
 | 25_architecture_vs_mlp | SkyShield and SkyShield-Mini against the size-matched MLPs seed by seed: per-class F1, distance to the training data, post-training and quantization-aware INT8 | Architecture controls |
 | 26_int8_seed_comparison | Paired bootstrap and McNemar tests of the quantization-aware INT8 models against the INT8 MLPs for each seed | Architecture controls |
 | 27_logistic_regression_convergence | Logistic regression baseline refitted to convergence (up to 5,000 iterations), tuned offsets and false alarm budgets for seeds 42, 1 and 2 | Classical baselines |
+| 28_per_source_and_quantile_seeds | Results of the shortlisted models by dataset of origin from the saved test predictions, and the teacher retrained on per-domain quantile features with seeds 1 and 2 | False alarm budgets and rare classes; per-domain alignment |
 | **Reproducibility** | | |
 | 20_reproducibility_ram_latency | Split identifiers and manifest, static RAM on a Cortex-M7 and end-to-end CPU latency | Data availability; latency |
 
