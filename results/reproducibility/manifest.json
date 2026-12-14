@@ -1,0 +1,351 @@
+{
+  "config1_merged": {
+    "features": [
+      "fin_flag",
+      "rst_flag",
+      "psh_flag",
+      "ack_flag",
+      "ece_flag",
+      "min_pkt_len",
+      "max_pkt_len",
+      "mean_pkt_len",
+      "pkt_variance",
+      "pkt_std",
+      "iat_mean",
+      "total_size",
+      "header_length"
+    ],
+    "classes": [
+      "BENIGN",
+      "Botnet",
+      "BruteForce",
+      "DDoS",
+      "DoS",
+      "PortScan",
+      "Spoofing",
+      "WebAttack"
+    ],
+    "splits": {
+      "train": {
+        "records": 8904652,
+        "n_features": 13,
+        "sha256_X": "a11a1bdf2f3201ce08a235174f68048bea07488582ef82aa54bbf6e11cef298e",
+        "sha256_y": "cac443da7468409d59ef05ac4e7236fdecebb80bffac5f99cf49c95f16f4b520",
+        "sha256_ids": "b36557e699cdf27c633e2a33625205679363211cfdabff7dd63a959d9e77d676",
+        "class_counts": {
+          "BENIGN": 1606255,
+          "Botnet": 999664,
+          "BruteForce": 12596,
+          "DDoS": 3961184,
+          "DoS": 1636324,
+          "PortScan": 405457,
+          "Spoofing": 267135,
+          "WebAttack": 16037
+        },
+        "unique_vectors_in_split": 8904652,
+        "source_counts": {
+          "CICIDS2017": 1156493,
+          "CIC-IoT2023": 7748159
+        }
+      },
+      "val": {
+        "records": 2224905,
+        "n_features": 13,
+        "sha256_X": "c850bae41ca5142136048174eca573fb272db360073403733eab9a6e034eee0a",
+        "sha256_y": "620d5d786d495717bb034050497ca05ec91049bba2df16d5afae5d334961da6a",
+        "sha256_ids": "5cd6346d26fbda1cca7d172b0f0e25c79a02589f4f6a9061d26f93e655e6b02b",
+        "class_counts": {
+          "BENIGN": 400735,
+          "Botnet": 249916,
+          "BruteForce": 3150,
+          "DDoS": 989992,
+          "DoS": 408957,
+          "PortScan": 101365,
+          "Spoofing": 66784,
+          "WebAttack": 4006
+        },
+        "unique_vectors_in_split": 2224905,
+        "source_counts": {
+          "CICIDS2017": 287864,
+          "CIC-IoT2023": 1937041
+        }
+      },
+      "test": {
+        "records": 2780513,
+        "n_features": 13,
+        "sha256_X": "9dc4d5b64b0ec9e06c6b528f840cd8707155e8b9a2b7777d01f4c7e12bd9035e",
+        "sha256_y": "9a9ba2d840f26abd366319560bfc8072e6aeaada01fa6d6b739e8aa8625ff8c3",
+        "sha256_ids": "396f114a078a56ec05358e7b089a5f9fa15ad6613e85a6623c1a49c39b79230e",
+        "class_counts": {
+          "BENIGN": 500507,
+          "Botnet": 312395,
+          "BruteForce": 3936,
+          "DDoS": 1237343,
+          "DoS": 511148,
+          "PortScan": 126705,
+          "Spoofing": 83480,
+          "WebAttack": 4999
+        },
+        "unique_vectors_in_split": 2780513,
+        "source_counts": {
+          "CICIDS2017": 359213,
+          "CIC-IoT2023": 2421300
+        }
+      }
+    },
+    "cross_split_overlap": {
+      "val_in_train": 0,
+      "test_in_train": 0,
+      "test_in_val": 0
+    },
+    "hash": "BLAKE2b-64 of the little-endian float32 bytes of each stored (scaled) feature vector"
+  },
+  "config2_cicids2017": {
+    "features": [
+      "Destination Port",
+      "Flow Duration",
+      "Total Fwd Packets",
+      "Total Backward Packets",
+      "Total Length of Fwd Packets",
+      "Total Length of Bwd Packets",
+      "Fwd Packet Length Max",
+      "Fwd Packet Length Min",
+      "Fwd Packet Length Mean",
+      "Fwd Packet Length Std",
+      "Bwd Packet Length Max",
+      "Bwd Packet Length Min",
+      "Bwd Packet Length Mean",
+      "Bwd Packet Length Std",
+      "Flow Bytes/s",
+      "Flow Packets/s",
+      "Flow IAT Mean",
+      "Flow IAT Std",
+      "Flow IAT Max",
+      "Flow IAT Min",
+      "Fwd IAT Total",
+      "Fwd IAT Mean",
+      "Fwd IAT Std",
+      "Fwd IAT Max",
+      "Fwd IAT Min",
+      "Bwd IAT Total",
+      "Bwd IAT Mean",
+      "Bwd IAT Std",
+      "Bwd IAT Max",
+      "Bwd IAT Min",
+      "Fwd PSH Flags",
+      "Fwd URG Flags",
+      "Fwd Header Length",
+      "Bwd Header Length",
+      "Fwd Packets/s",
+      "Bwd Packets/s",
+      "Min Packet Length",
+      "Max Packet Length",
+      "Packet Length Mean",
+      "Packet Length Std",
+      "Packet Length Variance",
+      "FIN Flag Count",
+      "RST Flag Count",
+      "PSH Flag Count",
+      "ACK Flag Count",
+      "URG Flag Count",
+      "ECE Flag Count",
+      "Down/Up Ratio",
+      "Average Packet Size",
+      "Subflow Bwd Bytes",
+      "Init_Win_bytes_forward",
+      "Init_Win_bytes_backward",
+      "act_data_pkt_fwd",
+      "min_seg_size_forward",
+      "Active Mean",
+      "Active Std",
+      "Active Max",
+      "Active Min",
+      "Idle Mean",
+      "Idle Std",
+      "Idle Max",
+      "Idle Min"
+    ],
+    "classes": [
+      "BENIGN",
+      "Botnet",
+      "BruteForce",
+      "DDoS",
+      "DoS",
+      "PortScan",
+      "Spoofing",
+      "WebAttack"
+    ],
+    "splits": {
+      "train": {
+        "records": 1595841,
+        "n_features": 62,
+        "sha256_X": "9d92dad5e8b52bb840b641149dfbf5466dc859faf9a2c8414e52f2c8517ba9f2",
+        "sha256_y": "8a3f850ea0a6a9b355a3477f06f2861f540bda30a95f302eebf396f3cf810672",
+        "sha256_ids": "2e30df6fbc24d9aa6fc96d1f48836025d62c8a9415a81df6200f816fd60155a1",
+        "class_counts": {
+          "BENIGN": 1323992,
+          "Botnet": 1247,
+          "BruteForce": 5852,
+          "DDoS": 81915,
+          "DoS": 123781,
+          "PortScan": 57683,
+          "WebAttack": 1371
+        },
+        "unique_vectors_in_split": 1595841
+      },
+      "val": {
+        "records": 398933,
+        "n_features": 62,
+        "sha256_X": "04a4facd36a8626c5999ecff13abc85e7b9f0516dab19a7e2eeb225cfed0f631",
+        "sha256_y": "6a2fb38160e3c5c5f306ff3b721a8c8d652dfa80f4a3c3e0a485fb14023fb533",
+        "sha256_ids": "d31bdd7e12a9e10c1e90189c3d8f4ee52732b40ee0767cd0b73c8f567501210e",
+        "class_counts": {
+          "BENIGN": 330970,
+          "Botnet": 311,
+          "BruteForce": 1463,
+          "DDoS": 20479,
+          "DoS": 30946,
+          "PortScan": 14421,
+          "WebAttack": 343
+        },
+        "unique_vectors_in_split": 398933
+      },
+      "test": {
+        "records": 498669,
+        "n_features": 62,
+        "sha256_X": "0338bcf908ef6bb527a1549fdcc8762e952c7d7666943bfb6be9a03cc73e42d6",
+        "sha256_y": "95b46d18171ffccebadda3ac434dab9daf6e753939a13493361b84188896f6fb",
+        "sha256_ids": "c37f32a15ba1015996402a120a9b52219a35692b6e8dee0153f85932e3be6910",
+        "class_counts": {
+          "BENIGN": 413717,
+          "Botnet": 390,
+          "BruteForce": 1829,
+          "DDoS": 25597,
+          "DoS": 38681,
+          "PortScan": 18026,
+          "WebAttack": 429
+        },
+        "unique_vectors_in_split": 498669
+      }
+    },
+    "cross_split_overlap": {
+      "val_in_train": 0,
+      "test_in_train": 0,
+      "test_in_val": 0
+    },
+    "hash": "BLAKE2b-64 of the little-endian float32 bytes of each stored (scaled) feature vector"
+  },
+  "config3_ciciot2023": {
+    "features": [
+      "Header_Length",
+      "Protocol Type",
+      "Time_To_Live",
+      "Rate",
+      "fin_flag_number",
+      "syn_flag_number",
+      "rst_flag_number",
+      "psh_flag_number",
+      "ack_flag_number",
+      "ece_flag_number",
+      "cwr_flag_number",
+      "ack_count",
+      "syn_count",
+      "fin_count",
+      "rst_count",
+      "HTTP",
+      "HTTPS",
+      "DNS",
+      "Telnet",
+      "SMTP",
+      "SSH",
+      "IRC",
+      "TCP",
+      "UDP",
+      "DHCP",
+      "ARP",
+      "ICMP",
+      "IGMP",
+      "IPv",
+      "Tot sum",
+      "Min",
+      "Max",
+      "AVG",
+      "Std",
+      "IAT",
+      "Number",
+      "Variance"
+    ],
+    "classes": [
+      "BENIGN",
+      "Botnet",
+      "BruteForce",
+      "DDoS",
+      "DoS",
+      "PortScan",
+      "Spoofing",
+      "WebAttack"
+    ],
+    "splits": {
+      "train": {
+        "records": 12537713,
+        "n_features": 37,
+        "sha256_X": "73c4a633f49b8f47c7848d141251c7b37486b13cf0e8180fe8abee414261c8e4",
+        "sha256_y": "9967841a508724ce7629527afbe765ac1d54064ab5e7560385d429c8b90a8326",
+        "sha256_ids": "7e2d6150217f7825d7ff659b096e4a12a4aca2fb9e88c87d701015b75b1659dd",
+        "class_counts": {
+          "BENIGN": 669642,
+          "Botnet": 1506766,
+          "BruteForce": 8002,
+          "DDoS": 7386476,
+          "DoS": 2255441,
+          "PortScan": 418138,
+          "Spoofing": 278152,
+          "WebAttack": 15096
+        },
+        "unique_vectors_in_split": 12537713
+      },
+      "val": {
+        "records": 3134429,
+        "n_features": 37,
+        "sha256_X": "a3fa700e7ae567ffd490cc689b318cbeab235b372229d71ca488f54e22e06984",
+        "sha256_y": "51dc65a001b8faa5304e71d8369692d2f214d6352e2de22bad8bcac5bd435148",
+        "sha256_ids": "49144cb9104cea8851880acd0db69729e47a849762483388456548ed37c3ac0f",
+        "class_counts": {
+          "BENIGN": 167410,
+          "Botnet": 376691,
+          "BruteForce": 2000,
+          "DDoS": 1846620,
+          "DoS": 563861,
+          "PortScan": 104535,
+          "Spoofing": 69538,
+          "WebAttack": 3774
+        },
+        "unique_vectors_in_split": 3134429
+      },
+      "test": {
+        "records": 3918036,
+        "n_features": 37,
+        "sha256_X": "bd7094a6fdc09255d35ebab40acb42b0a7c428316c2f51eb0f2402c976e63540",
+        "sha256_y": "3f8cb2016210024ba9aabed0df90784c49c7a0f1e71599e06e9603d6543d323f",
+        "sha256_ids": "73309cb6482d2d04f4f8ba039828e6fc0b77faa6686926b1a3d303a6c294adb8",
+        "class_counts": {
+          "BENIGN": 209263,
+          "Botnet": 470864,
+          "BruteForce": 2501,
+          "DDoS": 2308274,
+          "DoS": 704825,
+          "PortScan": 130668,
+          "Spoofing": 86923,
+          "WebAttack": 4718
+        },
+        "unique_vectors_in_split": 3918036
+      }
+    },
+    "cross_split_overlap": {
+      "val_in_train": 0,
+      "test_in_train": 0,
+      "test_in_val": 0
+    },
+    "hash": "BLAKE2b-64 of the little-endian float32 bytes of each stored (scaled) feature vector"
+  }
+}
