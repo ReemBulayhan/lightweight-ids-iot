@@ -1,0 +1,15 @@
+# Versions used in the experiments (Google Colab, Python 3.13)
+tensorflow==2.21.0
+numpy
+pandas
+scipy
+scikit-learn==1.6.1
+xgboost>=2.1
+matplotlib
+
+# Quantization-aware training (notebooks 09, 23, 24, 25 and 26; requires Keras 2)
+tf_keras~=2.21.0
+tensorflow-model-optimization==0.8.1
+
+# Optional: standalone TensorFlow Lite interpreter, used if tf.lite.Interpreter is unavailable
+ai-edge-litert
