@@ -70,6 +70,8 @@ The notebooks use Drive paths `/content/drive/MyDrive/Thesis/outputs_v3/`. To ru
 
 Logs, checkpoints, predictions and model files are not in `results/`.
 
+`results/baselines_v2/c_code/`: generated C sources of the CART, shallow Random Forest, logistic regression and compact XGBoost models compiled for Arm Cortex-M7 (-Os); `results/reproducibility/c_build/selector.c` is used in the RAM accounting of notebook 20.
+
 Microcontroller estimates: the six merged `config1_merged` files in `models/tflite/` (teacher and student; float32, INT8 PTQ, QAT INT8) were profiled in Edge Impulse Studio with the EON Compiler for the Arduino Nicla Vision (Cortex-M7 and Cortex-M4 cores). This step was done in the Edge Impulse web UI, not in a notebook.
 
 ## License
