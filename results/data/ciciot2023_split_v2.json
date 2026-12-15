@@ -1,0 +1,11 @@
+{
+  "scheme": "stratified 80/20, then 80/20 of the training part (64/16/20)",
+  "reference_split": "Misrak & Melaku (2025)",
+  "excluded": {},
+  "reference_exclusion": "Wisanwanichthan & Thammawichai (2025)",
+  "rows": {
+    "train": 13248672,
+    "val": 3312169,
+    "test": 4140211
+  }
+}

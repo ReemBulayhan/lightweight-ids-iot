@@ -1,0 +1,9 @@
+{
+  "model": "teacher_config3_ciciot2023_seed1",
+  "config": "config3_ciciot2023",
+  "macro_f1_float32": 0.5941102263593122,
+  "macro_f1_int8": 0.6060686863937926,
+  "change": 0.011958460034480423,
+  "agreement": 0.9313005291426623,
+  "int8_kb": 71.6
+}

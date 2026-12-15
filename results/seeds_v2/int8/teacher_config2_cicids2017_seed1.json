@@ -1,0 +1,9 @@
+{
+  "model": "teacher_config2_cicids2017_seed1",
+  "config": "config2_cicids2017",
+  "macro_f1_float32": 0.812225124958374,
+  "macro_f1_int8": 0.7985038835019053,
+  "change": -0.013721241456468691,
+  "agreement": 0.9978382454092795,
+  "int8_kb": 74.7
+}

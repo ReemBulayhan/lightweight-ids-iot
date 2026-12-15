@@ -1,0 +1,9 @@
+{
+  "model": "kd_config1_merged_seed1",
+  "config": "config1_merged",
+  "macro_f1_float32": 0.5855350659059184,
+  "macro_f1_int8": 0.21304642582553768,
+  "change": -0.37248864008038074,
+  "agreement": 0.3723787660766197,
+  "int8_kb": 22.2
+}

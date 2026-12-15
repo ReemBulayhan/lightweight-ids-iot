@@ -1,0 +1,62 @@
+{
+  "cart": {
+    "text_bytes": 51448,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 50.2,
+    "stack_bytes": 64,
+    "stack_kind": "static",
+    "input_buffer_bytes": 52,
+    "static_ram_bytes": 116
+  },
+  "random_forest_shallow": {
+    "text_bytes": 203284,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 198.5,
+    "stack_bytes": 72,
+    "stack_kind": "static",
+    "input_buffer_bytes": 52,
+    "static_ram_bytes": 124
+  },
+  "logistic_regression": {
+    "text_bytes": 532,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 0.5,
+    "stack_bytes": 20,
+    "stack_kind": "static",
+    "input_buffer_bytes": 52,
+    "static_ram_bytes": 72
+  },
+  "xgboost_compact_100x4_config1_merged": {
+    "text_bytes": 268000,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 261.7,
+    "stack_bytes": 56,
+    "stack_kind": "static",
+    "input_buffer_bytes": 52,
+    "static_ram_bytes": 108
+  },
+  "xgboost_compact_20x3_config1_merged": {
+    "text_bytes": 27612,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 27.0,
+    "stack_bytes": 56,
+    "stack_kind": "static",
+    "input_buffer_bytes": 52,
+    "static_ram_bytes": 108
+  },
+  "selector": {
+    "text_bytes": 138,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 0.1,
+    "stack_bytes": 8,
+    "stack_kind": "static",
+    "input_buffer_bytes": 52,
+    "static_ram_bytes": 60
+  }
+}

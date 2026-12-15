@@ -1,0 +1,8 @@
+{
+  "run": "random_forest_config3_ciciot2023_seed2",
+  "seed": 2,
+  "macro_f1": 0.6940867099183966,
+  "accuracy": 0.8705351354607257,
+  "false_alarm_rate": 0.10529811767966624,
+  "train_minutes": 1.59
+}

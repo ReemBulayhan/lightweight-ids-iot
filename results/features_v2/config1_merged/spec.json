@@ -1,0 +1,114 @@
+{
+  "features": [
+    "fin_flag",
+    "rst_flag",
+    "psh_flag",
+    "ack_flag",
+    "ece_flag",
+    "min_pkt_len",
+    "max_pkt_len",
+    "mean_pkt_len",
+    "pkt_variance",
+    "pkt_std",
+    "iat_mean",
+    "total_size",
+    "header_length"
+  ],
+  "train_min": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "train_max": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    7306.0,
+    52194.0,
+    9430.2998046875,
+    127834928.0,
+    11306.4111328125,
+    78612000000.0,
+    656776448.0,
+    60.0
+  ],
+  "log_features": [
+    "min_pkt_len",
+    "max_pkt_len",
+    "mean_pkt_len",
+    "pkt_variance",
+    "pkt_std",
+    "iat_mean",
+    "total_size"
+  ],
+  "wide_range_threshold": 1000,
+  "classes": [
+    "BENIGN",
+    "Botnet",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "PortScan",
+    "Spoofing",
+    "WebAttack"
+  ],
+  "mapping": {
+    "fin_flag": [
+      "FIN Flag Count",
+      "fin_flag_number"
+    ],
+    "rst_flag": [
+      "RST Flag Count",
+      "rst_flag_number"
+    ],
+    "psh_flag": [
+      "PSH Flag Count",
+      "psh_flag_number"
+    ],
+    "ack_flag": [
+      "ACK Flag Count",
+      "ack_flag_number"
+    ],
+    "ece_flag": [
+      "ECE Flag Count",
+      "ece_flag_number"
+    ],
+    "min_pkt_len": [
+      "Min Packet Length",
+      "Min"
+    ],
+    "max_pkt_len": [
+      "Max Packet Length",
+      "Max"
+    ],
+    "mean_pkt_len": [
+      "Packet Length Mean",
+      "AVG"
+    ],
+    "pkt_variance": [
+      "Packet Length Variance",
+      "Variance"
+    ],
+    "pkt_std": [
+      "Packet Length Std",
+      "Std"
+    ]
+  },
+  "corrected": {
+    "iat_mean": "CICIDS Flow IAT Mean (us) | CIC-IoT2023 IAT x 1e6",
+    "total_size": "CICIDS Fwd + Bwd total length | CIC-IoT2023 Tot sum",
+    "header_length": "CICIDS Fwd Header Length / Total Fwd Packets, clipped to [0, 60] | CIC-IoT2023 Header_Length"
+  }
+}

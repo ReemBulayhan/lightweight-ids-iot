@@ -1,0 +1,87 @@
+{
+  "run": "teacher_lr0.001_bs128",
+  "arch": "teacher",
+  "lr": 0.001,
+  "batch": 128,
+  "params": 44110,
+  "epochs": 9,
+  "best_epoch": 4,
+  "train_minutes": 24.52,
+  "val_default_macro_f1": 0.5956859108412995,
+  "val_tuned_macro_f1": 0.6688658818596224,
+  "offsets": [
+    1.0,
+    0.0,
+    -1.25,
+    0.5,
+    0.0,
+    0.5,
+    0.25,
+    -0.75
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.77124,
+      "val_loss": 0.53826,
+      "val_acc": 0.72551,
+      "val_macro_f1": 0.56595
+    },
+    {
+      "epoch": 2,
+      "loss": 0.72518,
+      "val_loss": 0.49143,
+      "val_acc": 0.7533,
+      "val_macro_f1": 0.57925
+    },
+    {
+      "epoch": 3,
+      "loss": 0.71784,
+      "val_loss": 0.47893,
+      "val_acc": 0.74648,
+      "val_macro_f1": 0.57643
+    },
+    {
+      "epoch": 4,
+      "loss": 0.71562,
+      "val_loss": 0.4534,
+      "val_acc": 0.77607,
+      "val_macro_f1": 0.59569
+    },
+    {
+      "epoch": 5,
+      "loss": 0.72378,
+      "val_loss": 0.46353,
+      "val_acc": 0.75256,
+      "val_macro_f1": 0.57898
+    },
+    {
+      "epoch": 6,
+      "loss": 0.71953,
+      "val_loss": 0.46976,
+      "val_acc": 0.75519,
+      "val_macro_f1": 0.59343
+    },
+    {
+      "epoch": 7,
+      "loss": 0.72995,
+      "val_loss": 0.49523,
+      "val_acc": 0.75571,
+      "val_macro_f1": 0.57471
+    },
+    {
+      "epoch": 8,
+      "loss": 0.72416,
+      "val_loss": 0.46086,
+      "val_acc": 0.76211,
+      "val_macro_f1": 0.59231
+    },
+    {
+      "epoch": 9,
+      "loss": 0.72945,
+      "val_loss": 0.56565,
+      "val_acc": 0.73841,
+      "val_macro_f1": 0.55753
+    }
+  ]
+}

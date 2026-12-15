@@ -1,0 +1,14 @@
+{
+  "files": 8,
+  "rows_raw": 2830743,
+  "rows_inf_or_nan": 2867,
+  "unmapped": {
+    "Infiltration": 36
+  },
+  "dropped_dup_columns": [
+    "Fwd Header Length.1"
+  ],
+  "rows_after_inf_nan_unmapped": 2827840,
+  "rows_duplicate_removed": 329896,
+  "rows_clean": 2497944
+}

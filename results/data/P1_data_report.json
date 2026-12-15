@@ -1,0 +1,451 @@
+{
+  "cicids2017": {
+    "files": 8,
+    "rows_raw": 2830743,
+    "rows_inf_or_nan": 2867,
+    "unmapped": {
+      "Infiltration": 36
+    },
+    "dropped_dup_columns": [
+      "Fwd Header Length.1"
+    ],
+    "rows_after_inf_nan_unmapped": 2827840,
+    "rows_duplicate_removed": 329896,
+    "rows_clean": 2497944,
+    "n_features": 77,
+    "split": {
+      "train": 1598676,
+      "val": 399670,
+      "test": 499587
+    },
+    "labels_absent": [
+      "Heartbleed"
+    ],
+    "negative_columns": {
+      "Flow Duration": 63,
+      "Flow Bytes/s": 49,
+      "Flow Packets/s": 63,
+      "Flow IAT Mean": 63,
+      "Flow IAT Max": 63,
+      "Flow IAT Min": 1821,
+      "Fwd IAT Min": 10,
+      "Fwd Header Length": 24,
+      "Bwd Header Length": 14,
+      "Init_Win_bytes_forward": 571186,
+      "Init_Win_bytes_backward": 763963,
+      "min_seg_size_forward": 24
+    },
+    "constant_columns": [
+      "Bwd PSH Flags",
+      "Bwd URG Flags",
+      "Fwd Avg Bytes/Bulk",
+      "Fwd Avg Packets/Bulk",
+      "Fwd Avg Bulk Rate",
+      "Bwd Avg Bytes/Bulk",
+      "Bwd Avg Packets/Bulk",
+      "Bwd Avg Bulk Rate"
+    ],
+    "identical_pairs": [
+      [
+        "Total Fwd Packets",
+        "Subflow Fwd Packets"
+      ],
+      [
+        "Total Backward Packets",
+        "Subflow Bwd Packets"
+      ],
+      [
+        "Total Length of Fwd Packets",
+        "Subflow Fwd Bytes"
+      ],
+      [
+        "Fwd Packet Length Mean",
+        "Avg Fwd Segment Size"
+      ],
+      [
+        "Bwd Packet Length Mean",
+        "Avg Bwd Segment Size"
+      ],
+      [
+        "Fwd PSH Flags",
+        "SYN Flag Count"
+      ],
+      [
+        "Bwd PSH Flags",
+        "Bwd URG Flags"
+      ],
+      [
+        "Bwd PSH Flags",
+        "Fwd Avg Bytes/Bulk"
+      ],
+      [
+        "Bwd PSH Flags",
+        "Fwd Avg Packets/Bulk"
+      ],
+      [
+        "Bwd PSH Flags",
+        "Fwd Avg Bulk Rate"
+      ],
+      [
+        "Bwd PSH Flags",
+        "Bwd Avg Bytes/Bulk"
+      ],
+      [
+        "Bwd PSH Flags",
+        "Bwd Avg Packets/Bulk"
+      ],
+      [
+        "Bwd PSH Flags",
+        "Bwd Avg Bulk Rate"
+      ],
+      [
+        "Fwd URG Flags",
+        "CWE Flag Count"
+      ],
+      [
+        "Bwd URG Flags",
+        "Fwd Avg Bytes/Bulk"
+      ],
+      [
+        "Bwd URG Flags",
+        "Fwd Avg Packets/Bulk"
+      ],
+      [
+        "Bwd URG Flags",
+        "Fwd Avg Bulk Rate"
+      ],
+      [
+        "Bwd URG Flags",
+        "Bwd Avg Bytes/Bulk"
+      ],
+      [
+        "Bwd URG Flags",
+        "Bwd Avg Packets/Bulk"
+      ],
+      [
+        "Bwd URG Flags",
+        "Bwd Avg Bulk Rate"
+      ],
+      [
+        "RST Flag Count",
+        "ECE Flag Count"
+      ],
+      [
+        "Fwd Avg Bytes/Bulk",
+        "Fwd Avg Packets/Bulk"
+      ],
+      [
+        "Fwd Avg Bytes/Bulk",
+        "Fwd Avg Bulk Rate"
+      ],
+      [
+        "Fwd Avg Bytes/Bulk",
+        "Bwd Avg Bytes/Bulk"
+      ],
+      [
+        "Fwd Avg Bytes/Bulk",
+        "Bwd Avg Packets/Bulk"
+      ],
+      [
+        "Fwd Avg Bytes/Bulk",
+        "Bwd Avg Bulk Rate"
+      ],
+      [
+        "Fwd Avg Packets/Bulk",
+        "Fwd Avg Bulk Rate"
+      ],
+      [
+        "Fwd Avg Packets/Bulk",
+        "Bwd Avg Bytes/Bulk"
+      ],
+      [
+        "Fwd Avg Packets/Bulk",
+        "Bwd Avg Packets/Bulk"
+      ],
+      [
+        "Fwd Avg Packets/Bulk",
+        "Bwd Avg Bulk Rate"
+      ],
+      [
+        "Fwd Avg Bulk Rate",
+        "Bwd Avg Bytes/Bulk"
+      ],
+      [
+        "Fwd Avg Bulk Rate",
+        "Bwd Avg Packets/Bulk"
+      ],
+      [
+        "Fwd Avg Bulk Rate",
+        "Bwd Avg Bulk Rate"
+      ],
+      [
+        "Bwd Avg Bytes/Bulk",
+        "Bwd Avg Packets/Bulk"
+      ],
+      [
+        "Bwd Avg Bytes/Bulk",
+        "Bwd Avg Bulk Rate"
+      ],
+      [
+        "Bwd Avg Packets/Bulk",
+        "Bwd Avg Bulk Rate"
+      ]
+    ],
+    "classes": {
+      "train": {
+        "BENIGN": 1326242,
+        "Botnet": 1246,
+        "BruteForce": 5856,
+        "DDoS": 81929,
+        "DoS": 123986,
+        "PortScan": 58044,
+        "Spoofing": 0,
+        "WebAttack": 1373
+      },
+      "val": {
+        "BENIGN": 331561,
+        "Botnet": 312,
+        "BruteForce": 1464,
+        "DDoS": 20482,
+        "DoS": 30998,
+        "PortScan": 14511,
+        "Spoofing": 0,
+        "WebAttack": 342
+      },
+      "test": {
+        "BENIGN": 414451,
+        "Botnet": 390,
+        "BruteForce": 1830,
+        "DDoS": 25603,
+        "DoS": 38746,
+        "PortScan": 18139,
+        "Spoofing": 0,
+        "WebAttack": 428
+      }
+    },
+    "original_labels": {
+      "train": {
+        "BENIGN": 1326242,
+        "DoS Hulk": 110621,
+        "DDoS": 81929,
+        "PortScan": 58044,
+        "DoS GoldenEye": 6581,
+        "FTP-Patator": 3796,
+        "DoS slowloris": 3439,
+        "DoS Slowhttptest": 3345,
+        "SSH-Patator": 2060,
+        "Bot": 1246,
+        "Web Attack - Brute Force": 941,
+        "Web Attack - XSS": 418,
+        "Web Attack - Sql Injection": 14
+      },
+      "val": {
+        "BENIGN": 331561,
+        "DoS Hulk": 27656,
+        "DDoS": 20482,
+        "PortScan": 14511,
+        "DoS GoldenEye": 1645,
+        "FTP-Patator": 949,
+        "DoS slowloris": 860,
+        "DoS Slowhttptest": 837,
+        "SSH-Patator": 515,
+        "Bot": 312,
+        "Web Attack - Brute Force": 235,
+        "Web Attack - XSS": 104,
+        "Web Attack - Sql Injection": 3
+      },
+      "test": {
+        "BENIGN": 414451,
+        "DoS Hulk": 34569,
+        "DDoS": 25603,
+        "PortScan": 18139,
+        "DoS GoldenEye": 2056,
+        "FTP-Patator": 1186,
+        "DoS slowloris": 1075,
+        "DoS Slowhttptest": 1046,
+        "SSH-Patator": 644,
+        "Bot": 390,
+        "Web Attack - Brute Force": 294,
+        "Web Attack - XSS": 130,
+        "Web Attack - Sql Injection": 4
+      }
+    }
+  },
+  "ciciot2023": {
+    "files": 63,
+    "rows_raw": 45019243,
+    "rows_inf_or_nan": 1000,
+    "unmapped": {},
+    "dropped_dup_columns": [],
+    "rows_after_inf_nan_unmapped": 45018243,
+    "rows_duplicate_removed": 24317191,
+    "rows_clean": 20701052,
+    "n_features": 39,
+    "split": {
+      "train": 13248672,
+      "val": 3312169,
+      "test": 4140211
+    },
+    "labels_absent": [
+      "BENIGNTRAFFIC",
+      "BRUTEFORCE-SSH",
+      "BRUTEFORCE-WEB",
+      "BRUTEFORCE-XML",
+      "BRUTEFORCE-XSS"
+    ],
+    "negative_columns": {},
+    "constant_columns": [],
+    "identical_pairs": [
+      [
+        "IPv",
+        "LLC"
+      ],
+      [
+        "AVG",
+        "Tot size"
+      ]
+    ],
+    "classes": {
+      "train": {
+        "BENIGN": 670231,
+        "Botnet": 1506766,
+        "BruteForce": 8013,
+        "DDoS": 7767542,
+        "DoS": 2582532,
+        "PortScan": 419462,
+        "Spoofing": 278953,
+        "WebAttack": 15173
+      },
+      "val": {
+        "BENIGN": 167558,
+        "Botnet": 376691,
+        "BruteForce": 2003,
+        "DDoS": 1941887,
+        "DoS": 645633,
+        "PortScan": 104866,
+        "Spoofing": 69738,
+        "WebAttack": 3793
+      },
+      "test": {
+        "BENIGN": 209448,
+        "Botnet": 470864,
+        "BruteForce": 2504,
+        "DDoS": 2427357,
+        "DoS": 807042,
+        "PortScan": 131082,
+        "Spoofing": 87173,
+        "WebAttack": 4741
+      }
+    },
+    "original_labels": {
+      "train": {
+        "DDOS-ICMP_FLOOD": 1211860,
+        "DDOS-UDP_FLOOD": 1201241,
+        "DDOS-SYN_FLOOD": 1119533,
+        "DOS-UDP_FLOOD": 1101345,
+        "DDOS-PSHACK_FLOOD": 1047882,
+        "DDOS-TCP_FLOOD": 984794,
+        "DDOS-RSTFINFLOOD": 799122,
+        "DDOS-SYNONYMOUSIP_FLOOD": 746451,
+        "DOS-SYN_FLOOD": 725575,
+        "DOS-TCP_FLOOD": 711810,
+        "BENIGN": 670231,
+        "MIRAI-GREETH_FLOOD": 573334,
+        "MIRAI-UDPPLAIN": 489536,
+        "MIRAI-GREIP_FLOOD": 443896,
+        "DDOS-ICMP_FRAGMENTATION": 275930,
+        "VULNERABILITYSCAN": 228019,
+        "DDOS-UDP_FRAGMENTATION": 174966,
+        "DDOS-ACK_FRAGMENTATION": 173766,
+        "MITM-ARPSPOOFING": 172124,
+        "DNS_SPOOFING": 106829,
+        "RECON-HOSTDISCOVERY": 81832,
+        "RECON-OSSCAN": 59084,
+        "RECON-PORTSCAN": 49144,
+        "DOS-HTTP_FLOOD": 43802,
+        "DDOS-HTTP_FLOOD": 17662,
+        "DDOS-SLOWLORIS": 14335,
+        "DICTIONARYBRUTEFORCE": 8013,
+        "BROWSERHIJACKING": 3558,
+        "COMMANDINJECTION": 3296,
+        "SQLINJECTION": 3214,
+        "XSS": 2371,
+        "BACKDOOR_MALWARE": 1968,
+        "RECON-PINGSWEEP": 1383,
+        "UPLOADING_ATTACK": 766
+      },
+      "val": {
+        "DDOS-ICMP_FLOOD": 302965,
+        "DDOS-UDP_FLOOD": 300311,
+        "DDOS-SYN_FLOOD": 279884,
+        "DOS-UDP_FLOOD": 275336,
+        "DDOS-PSHACK_FLOOD": 261970,
+        "DDOS-TCP_FLOOD": 246198,
+        "DDOS-RSTFINFLOOD": 199780,
+        "DDOS-SYNONYMOUSIP_FLOOD": 186613,
+        "DOS-SYN_FLOOD": 181394,
+        "DOS-TCP_FLOOD": 177952,
+        "BENIGN": 167558,
+        "MIRAI-GREETH_FLOOD": 143333,
+        "MIRAI-UDPPLAIN": 122384,
+        "MIRAI-GREIP_FLOOD": 110974,
+        "DDOS-ICMP_FRAGMENTATION": 68983,
+        "VULNERABILITYSCAN": 57005,
+        "DDOS-UDP_FRAGMENTATION": 43742,
+        "DDOS-ACK_FRAGMENTATION": 43441,
+        "MITM-ARPSPOOFING": 43031,
+        "DNS_SPOOFING": 26707,
+        "RECON-HOSTDISCOVERY": 20458,
+        "RECON-OSSCAN": 14771,
+        "RECON-PORTSCAN": 12286,
+        "DOS-HTTP_FLOOD": 10951,
+        "DDOS-HTTP_FLOOD": 4416,
+        "DDOS-SLOWLORIS": 3584,
+        "DICTIONARYBRUTEFORCE": 2003,
+        "BROWSERHIJACKING": 890,
+        "COMMANDINJECTION": 824,
+        "SQLINJECTION": 803,
+        "XSS": 593,
+        "BACKDOOR_MALWARE": 492,
+        "RECON-PINGSWEEP": 346,
+        "UPLOADING_ATTACK": 191
+      },
+      "test": {
+        "DDOS-ICMP_FLOOD": 378706,
+        "DDOS-UDP_FLOOD": 375388,
+        "DDOS-SYN_FLOOD": 349854,
+        "DOS-UDP_FLOOD": 344170,
+        "DDOS-PSHACK_FLOOD": 327463,
+        "DDOS-TCP_FLOOD": 307748,
+        "DDOS-RSTFINFLOOD": 249726,
+        "DDOS-SYNONYMOUSIP_FLOOD": 233266,
+        "DOS-SYN_FLOOD": 226743,
+        "DOS-TCP_FLOOD": 222441,
+        "BENIGN": 209448,
+        "MIRAI-GREETH_FLOOD": 179167,
+        "MIRAI-UDPPLAIN": 152980,
+        "MIRAI-GREIP_FLOOD": 138717,
+        "DDOS-ICMP_FRAGMENTATION": 86228,
+        "VULNERABILITYSCAN": 71256,
+        "DDOS-UDP_FRAGMENTATION": 54677,
+        "DDOS-ACK_FRAGMENTATION": 54302,
+        "MITM-ARPSPOOFING": 53789,
+        "DNS_SPOOFING": 33384,
+        "RECON-HOSTDISCOVERY": 25572,
+        "RECON-OSSCAN": 18464,
+        "RECON-PORTSCAN": 15358,
+        "DOS-HTTP_FLOOD": 13688,
+        "DDOS-HTTP_FLOOD": 5519,
+        "DDOS-SLOWLORIS": 4480,
+        "DICTIONARYBRUTEFORCE": 2504,
+        "BROWSERHIJACKING": 1112,
+        "COMMANDINJECTION": 1030,
+        "SQLINJECTION": 1004,
+        "XSS": 741,
+        "BACKDOOR_MALWARE": 615,
+        "RECON-PINGSWEEP": 432,
+        "UPLOADING_ATTACK": 239
+      }
+    }
+  }
+}

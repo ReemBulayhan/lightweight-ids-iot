@@ -1,0 +1,209 @@
+{
+  "features": [
+    "fin_flag",
+    "rst_flag",
+    "psh_flag",
+    "ack_flag",
+    "ece_flag",
+    "min_pkt_len",
+    "max_pkt_len",
+    "mean_pkt_len",
+    "pkt_variance",
+    "pkt_std",
+    "iat_mean",
+    "total_size",
+    "header_length"
+  ],
+  "train_min": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "train_max": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    7306.0,
+    40610.0,
+    9398.3330078125,
+    127834928.0,
+    11306.4111328125,
+    78612000000.0,
+    642288320.0,
+    60.0
+  ],
+  "log_features": [
+    "min_pkt_len",
+    "max_pkt_len",
+    "mean_pkt_len",
+    "pkt_variance",
+    "pkt_std",
+    "iat_mean",
+    "total_size"
+  ],
+  "wide_range_threshold": 1000,
+  "classes": [
+    "BENIGN",
+    "Botnet",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "PortScan",
+    "Spoofing",
+    "WebAttack"
+  ],
+  "dedup_majority": {
+    "records_in": 23198985,
+    "unique_vectors": 14107723,
+    "duplicate_records_removed": 9091262,
+    "vectors_with_conflicting_labels": 485661,
+    "records_in_conflicting_vectors": 5199978,
+    "vectors_resolved_by_majority": 302130,
+    "tie_vectors_removed": 183531,
+    "records_out": 13924192,
+    "vectors_present_in_both_datasets": 0
+  },
+  "dedup_after_scaling": {
+    "train": {
+      "records_in": 8911482,
+      "unique_vectors": 8906467,
+      "duplicate_records_removed": 5015,
+      "vectors_with_conflicting_labels": 53,
+      "records_in_conflicting_vectors": 107,
+      "vectors_resolved_by_majority": 1,
+      "tie_vectors_removed": 52,
+      "records_out": 8906415,
+      "removed_seen_in_earlier_split": 0
+    },
+    "val": {
+      "records_in": 2227871,
+      "unique_vectors": 2225295,
+      "duplicate_records_removed": 241,
+      "vectors_with_conflicting_labels": 5,
+      "records_in_conflicting_vectors": 10,
+      "vectors_resolved_by_majority": 0,
+      "tie_vectors_removed": 5,
+      "records_out": 2225290,
+      "removed_seen_in_earlier_split": 2335
+    },
+    "test": {
+      "records_in": 2784839,
+      "unique_vectors": 2781065,
+      "duplicate_records_removed": 347,
+      "vectors_with_conflicting_labels": 5,
+      "records_in_conflicting_vectors": 10,
+      "vectors_resolved_by_majority": 0,
+      "tie_vectors_removed": 5,
+      "records_out": 2781060,
+      "removed_seen_in_earlier_split": 3427
+    }
+  },
+  "overlap_before_final": {
+    "val": 0.1049,
+    "test": 0.1042
+  },
+  "overlap_after": {
+    "val": 0.0,
+    "test": 0.0
+  },
+  "class_counts": {
+    "train": {
+      "BENIGN": 1607931,
+      "Botnet": 999664,
+      "BruteForce": 12600,
+      "DDoS": 3961200,
+      "DoS": 1636392,
+      "PortScan": 405456,
+      "Spoofing": 267135,
+      "WebAttack": 16037
+    },
+    "val": {
+      "BENIGN": 401126,
+      "Botnet": 249916,
+      "BruteForce": 3150,
+      "DDoS": 989956,
+      "DoS": 408986,
+      "PortScan": 101364,
+      "Spoofing": 66784,
+      "WebAttack": 4008
+    },
+    "test": {
+      "BENIGN": 501010,
+      "Botnet": 312395,
+      "BruteForce": 3938,
+      "DDoS": 1237353,
+      "DoS": 511176,
+      "PortScan": 126705,
+      "Spoofing": 83480,
+      "WebAttack": 5003
+    }
+  },
+  "source_counts": {
+    "train": {
+      "CIC-IoT2023": 7748159,
+      "CICIDS2017": 1158256
+    },
+    "val": {
+      "CIC-IoT2023": 1937040,
+      "CICIDS2017": 288250
+    },
+    "test": {
+      "CIC-IoT2023": 2421301,
+      "CICIDS2017": 359759
+    }
+  },
+  "mapping": {
+    "fin_flag": [
+      "FIN Flag Count",
+      "fin_flag_number"
+    ],
+    "rst_flag": [
+      "RST Flag Count",
+      "rst_flag_number"
+    ],
+    "psh_flag": [
+      "PSH Flag Count",
+      "psh_flag_number"
+    ],
+    "ack_flag": [
+      "ACK Flag Count",
+      "ack_flag_number"
+    ],
+    "ece_flag": [
+      "ECE Flag Count",
+      "ece_flag_number"
+    ],
+    "min_pkt_len": [
+      "Min Packet Length",
+      "Min"
+    ],
+    "max_pkt_len": [
+      "Max Packet Length",
+      "Max"
+    ],
+    "mean_pkt_len": [
+      "Packet Length Mean",
+      "AVG"
+    ],
+    "pkt_variance": [
+      "Packet Length Variance",
+      "Variance"
+    ],
+    "pkt_std": [
+      "Packet Length Std",
+      "Std"
+    ]
+  }
+}

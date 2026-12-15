@@ -1,0 +1,9 @@
+{
+  "model": "kd_config2_cicids2017_seed1",
+  "config": "config2_cicids2017",
+  "macro_f1_float32": 0.7688801804843027,
+  "macro_f1_int8": 0.7807723640986516,
+  "change": 0.01189218361434885,
+  "agreement": 0.9900434957857818,
+  "int8_kb": 23.7
+}

@@ -1,0 +1,106 @@
+{
+  "table": [
+    {
+      "system": "domain-aware, teacher-size",
+      "params": 88230,
+      "f1_default": 0.6087671805035796,
+      "f1_tuned": 0.6911190409982955,
+      "fa_default": 0.1660096661984748,
+      "fa_tuned": 0.0795593268425816,
+      "f1_oracle_tuned": 0.6953069262937945,
+      "p90_ms": 0.02431889979561675
+    },
+    {
+      "system": "domain-aware, student-size",
+      "params": 6726,
+      "f1_default": 0.5762196773891402,
+      "f1_tuned": 0.6421192041544461,
+      "fa_default": 0.1971241161462277,
+      "fa_tuned": 0.12103127428787208,
+      "f1_oracle_tuned": 0.6429990132759444,
+      "p90_ms": 0.011945500409638043
+    },
+    {
+      "system": "unified, teacher",
+      "params": 44110,
+      "f1_default": 0.5975288241744021,
+      "f1_tuned": 0.6809609776409613,
+      "fa_default": 0.22668813822783695,
+      "fa_tuned": 0.12278749348160967,
+      "f1_oracle_tuned": NaN,
+      "p90_ms": 0.02300719997947454
+    },
+    {
+      "system": "unified, student_kd",
+      "params": 3358,
+      "f1_default": 0.5830037350480965,
+      "f1_tuned": 0.675076048153197,
+      "fa_default": 0.28201403776570555,
+      "fa_tuned": 0.13954849782320722,
+      "f1_oracle_tuned": NaN,
+      "p90_ms": 0.012108099872421008
+    },
+    {
+      "system": "unified, student_nokd",
+      "params": 3358,
+      "f1_default": 0.5716818240318899,
+      "f1_tuned": 0.6656276561203536,
+      "fa_default": 0.2839400847540594,
+      "fa_tuned": 0.1396384066556512,
+      "f1_oracle_tuned": NaN,
+      "p90_ms": 0.011815699508588295
+    }
+  ],
+  "per_class_f1_tuned": {
+    "domain_aware_teacher": {
+      "BENIGN": 0.9001,
+      "Botnet": 0.9943,
+      "BruteForce": 0.4664,
+      "DDoS": 0.8674,
+      "DoS": 0.6881,
+      "PortScan": 0.6903,
+      "Spoofing": 0.7431,
+      "WebAttack": 0.1792
+    },
+    "domain_aware_student": {
+      "BENIGN": 0.8766,
+      "Botnet": 0.9904,
+      "BruteForce": 0.4125,
+      "DDoS": 0.8559,
+      "DoS": 0.6526,
+      "PortScan": 0.6398,
+      "Spoofing": 0.5851,
+      "WebAttack": 0.124
+    },
+    "unified_teacher": {
+      "BENIGN": 0.8749,
+      "Botnet": 0.9931,
+      "BruteForce": 0.534,
+      "DDoS": 0.849,
+      "DoS": 0.6804,
+      "PortScan": 0.6672,
+      "Spoofing": 0.7121,
+      "WebAttack": 0.1369
+    },
+    "unified_student_kd": {
+      "BENIGN": 0.8679,
+      "Botnet": 0.9924,
+      "BruteForce": 0.5262,
+      "DDoS": 0.8515,
+      "DoS": 0.6594,
+      "PortScan": 0.6542,
+      "Spoofing": 0.7466,
+      "WebAttack": 0.1022
+    },
+    "unified_student_nokd": {
+      "BENIGN": 0.8583,
+      "Botnet": 0.9918,
+      "BruteForce": 0.5277,
+      "DDoS": 0.8374,
+      "DoS": 0.6706,
+      "PortScan": 0.6573,
+      "Spoofing": 0.6519,
+      "WebAttack": 0.1301
+    }
+  }
+}

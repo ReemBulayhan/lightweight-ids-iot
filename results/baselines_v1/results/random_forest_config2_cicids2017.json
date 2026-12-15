@@ -1,0 +1,154 @@
+{
+  "run": "random_forest_config2_cicids2017",
+  "method": "random_forest",
+  "config": "config2_cicids2017",
+  "seed": 42,
+  "train_rows": 1595841,
+  "train_minutes": 0.67,
+  "params": {
+    "n_estimators": 100,
+    "max_samples": 500000,
+    "class_weight": "N/(K*N_c)"
+  },
+  "nodes": 291650,
+  "model_file_kb": 34214.8,
+  "inference_seconds_test": 3.41,
+  "test": {
+    "macro_f1": 0.9648484257561988,
+    "accuracy": 0.9992199234361872,
+    "weighted_f1": 0.9992036276863918,
+    "false_alarm_rate": 0.00030697312414040834,
+    "macro_fpr": 0.00046179226294603044,
+    "per_class": {
+      "BENIGN": {
+        "precision": 0.9993959017977962,
+        "recall": 0.9996930268758596,
+        "f1": 0.9995444422559413,
+        "fpr": 0.002942838308691967,
+        "support": 413717
+      },
+      "Botnet": {
+        "precision": 0.8825396825396825,
+        "recall": 0.7128205128205128,
+        "f1": 0.7886524822695036,
+        "fpr": 7.425558773297691e-05,
+        "support": 390
+      },
+      "BruteForce": {
+        "precision": 1.0,
+        "recall": 0.9917987971569163,
+        "f1": 0.9958825144111996,
+        "fpr": 0.0,
+        "support": 1829
+      },
+      "DDoS": {
+        "precision": 1.0,
+        "recall": 0.9991795913583623,
+        "f1": 0.999589627342544,
+        "fpr": 0.0,
+        "support": 25597
+      },
+      "DoS": {
+        "precision": 0.9990423191406755,
+        "recall": 0.9978542436855303,
+        "f1": 0.9984479279838584,
+        "fpr": 8.043688096211206e-05,
+        "support": 38681
+      },
+      "PortScan": {
+        "precision": 0.9965700376189423,
+        "recall": 0.999334294907356,
+        "f1": 0.9979502520635976,
+        "fpr": 0.00012899386863014754,
+        "support": 18026
+      },
+      "WebAttack": {
+        "precision": 0.9927360774818402,
+        "recall": 0.9557109557109557,
+        "f1": 0.9738717339667459,
+        "fpr": 6.021194605009634e-06,
+        "support": 429
+      }
+    },
+    "confusion_matrix": [
+      [
+        413590,
+        37,
+        0,
+        0,
+        29,
+        61,
+        0
+      ],
+      [
+        112,
+        278,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        15,
+        0,
+        1814,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        19,
+        0,
+        0,
+        25576,
+        2,
+        0,
+        0
+      ],
+      [
+        81,
+        0,
+        0,
+        0,
+        38598,
+        1,
+        1
+      ],
+      [
+        4,
+        0,
+        0,
+        0,
+        6,
+        18014,
+        2
+      ],
+      [
+        19,
+        0,
+        0,
+        0,
+        0,
+        0,
+        410
+      ]
+    ],
+    "labels": [
+      "BENIGN",
+      "Botnet",
+      "BruteForce",
+      "DDoS",
+      "DoS",
+      "PortScan",
+      "WebAttack"
+    ],
+    "test_rows": 498669,
+    "predicted_outside_labels": 0
+  },
+  "cpu_latency_single_stream": {
+    "p90_ms": 5.8666658999300125,
+    "mean_ms": 5.793917219733213
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "files": 63,
+  "rows_raw": 45019243,
+  "rows_inf_or_nan": 1000,
+  "unmapped": {},
+  "dropped_dup_columns": [],
+  "rows_after_inf_nan_unmapped": 45018243,
+  "rows_duplicate_removed": 24317191,
+  "rows_clean": 20701052
+}

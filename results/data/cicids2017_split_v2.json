@@ -1,0 +1,13 @@
+{
+  "scheme": "stratified 80/20, then 80/20 of the training part (64/16/20)",
+  "reference_split": "Misrak & Melaku (2025)",
+  "excluded": {
+    "Heartbleed": 11
+  },
+  "reference_exclusion": "Wisanwanichthan & Thammawichai (2025)",
+  "rows": {
+    "train": 1598676,
+    "val": 399670,
+    "test": 499587
+  }
+}

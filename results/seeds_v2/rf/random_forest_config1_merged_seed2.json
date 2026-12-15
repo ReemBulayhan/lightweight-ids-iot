@@ -1,0 +1,8 @@
+{
+  "run": "random_forest_config1_merged_seed2",
+  "seed": 2,
+  "macro_f1": 0.726278370611194,
+  "accuracy": 0.8701347557087488,
+  "false_alarm_rate": 0.047587746025530064,
+  "train_minutes": 1.19
+}

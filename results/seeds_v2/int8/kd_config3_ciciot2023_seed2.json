@@ -1,0 +1,9 @@
+{
+  "model": "kd_config3_ciciot2023_seed2",
+  "config": "config3_ciciot2023",
+  "macro_f1_float32": 0.5901158704259687,
+  "macro_f1_int8": 0.544210086707425,
+  "change": -0.0459057837185437,
+  "agreement": 0.782956052471187,
+  "int8_kb": 22.9
+}

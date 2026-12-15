@@ -1,0 +1,57 @@
+{
+  "table": [
+    {
+      "model": "SkyShield-IDS (teacher)",
+      "runs": 3,
+      "macro_f1_mean": 0.6087631238378495,
+      "macro_f1_sd": 0.0097122604462612,
+      "acc_mean": 0.778470615554276,
+      "far_mean": 0.23881251078073498,
+      "macro_f1_values": [
+        0.5975,
+        0.6144,
+        0.6143
+      ]
+    },
+    {
+      "model": "SkyShield-IDS-S (KD)",
+      "runs": 3,
+      "macro_f1_mean": 0.5841780057351896,
+      "macro_f1_sd": 0.001275526547915069,
+      "acc_mean": 0.7380545724236258,
+      "far_mean": 0.2763877428287716,
+      "macro_f1_values": [
+        0.583,
+        0.5855,
+        0.584
+      ]
+    },
+    {
+      "model": "Student without KD",
+      "runs": 3,
+      "macro_f1_mean": 0.5861398005265906,
+      "macro_f1_sd": 0.013746634335204698,
+      "acc_mean": 0.750219354006497,
+      "far_mean": 0.2726801689753257,
+      "macro_f1_values": [
+        0.5717,
+        0.5877,
+        0.599
+      ]
+    },
+    {
+      "model": "teacher_sqrtweights_seed42",
+      "runs": 1,
+      "macro_f1_mean": 0.7008116819127107,
+      "acc_mean": 0.8439971329031729,
+      "far_mean": 0.1270731478281023
+    },
+    {
+      "model": "teacher_esf1_seed42",
+      "runs": 1,
+      "macro_f1_mean": 0.612298693845389,
+      "acc_mean": 0.7777917240451672,
+      "far_mean": 0.2268859376592136
+    }
+  ]
+}

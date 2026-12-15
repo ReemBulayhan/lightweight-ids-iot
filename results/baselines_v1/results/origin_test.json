@@ -1,0 +1,47 @@
+{
+  "run": "origin_test",
+  "method": "origin",
+  "config": "config1_merged",
+  "seed": 42,
+  "train_rows": 8904652,
+  "xgboost": {
+    "accuracy": 0.9999967631872249,
+    "balanced_accuracy": 0.9999945852007397,
+    "auc": 0.999999999673474,
+    "trees": 406,
+    "importance": {
+      "fin_flag": 0.0,
+      "rst_flag": 0.00036737683694809675,
+      "psh_flag": 0.0030905664898455143,
+      "ack_flag": 0.01831158995628357,
+      "ece_flag": 0.00017874276090878993,
+      "min_pkt_len": 0.8565501570701599,
+      "max_pkt_len": 0.0011396518675610423,
+      "mean_pkt_len": 0.0030559187289327383,
+      "pkt_variance": 0.00015337239892687649,
+      "pkt_std": 6.21852814219892e-05,
+      "iat_mean": 0.00045349649735726416,
+      "total_size": 0.06374024599790573,
+      "header_length": 0.052896589040756226
+    }
+  },
+  "tree_depth1": {
+    "accuracy": 0.9846459987779234,
+    "balanced_accuracy": 0.9639760585411412,
+    "rules": "|--- min_pkt_len <= 0.45\n|   |--- class: 0\n|--- min_pkt_len >  0.45\n|   |--- class: 1\n"
+  },
+  "tree_depth2": {
+    "accuracy": 0.9981938584714404,
+    "balanced_accuracy": 0.9971409460825154,
+    "rules": "|--- min_pkt_len <= 0.45\n|   |--- header_length <= 0.33\n|   |   |--- class: 1\n|   |--- header_length >  0.33\n|   |   |--- class: 0\n|--- min_pkt_len >  0.45\n|   |--- total_size <= 0.36\n|   |   |--- class: 0\n|   |--- total_size >  0.36\n|   |   |--- class: 1\n"
+  },
+  "per_class_accuracy": {
+    "BENIGN": 0.9999940060778371,
+    "Botnet": 1.0,
+    "BruteForce": 1.0,
+    "DDoS": 0.9999983836333175,
+    "DoS": 1.0,
+    "PortScan": 1.0,
+    "WebAttack": 0.9997999599919984
+  }
+}

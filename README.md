@@ -9,7 +9,7 @@ notebooks/      Colab notebooks, run in numeric order
 src/models.py   model builders (A-E, student), KD loss, class weights
 models/keras/   trained Keras models
 models/tflite/  TFLite fp32 / INT8 models
-results/        JSON results, split manifest
+results/        JSON / CSV results per notebook, split manifest
 ```
 
 TFLite file names: `teacher_config1_merged_qat_int8` = SkyShield-Lite, `student_kd_config1_merged_qat_int8` = student after QAT.
@@ -64,8 +64,13 @@ The notebooks use Drive paths `/content/drive/MyDrive/Thesis/outputs_v3/`. To ru
 | 26 | QAT INT8 vs MLP INT8 per seed | GPU |
 | 27 | logistic regression to convergence | CPU |
 | 28 | per-source eval, quantile model seeds 1-2 | GPU |
+| 29 | figures: confusion matrix, Macro F1 vs size | CPU |
 
 `results/reproducibility/manifest.json`: split sizes, class / source counts, SHA-256 of split files, cross-split overlap check.
+
+`results/<folder>/` for notebooks 10-28 uses the same folder names as `outputs_v3/` on Drive (e.g. `baselines_v1` = notebook 10, `baselines_v2` = notebook 15). Logs, checkpoints, predictions and model files are not included.
+
+Microcontroller estimates: the six merged `config1_merged` files in `models/tflite/` (teacher and student; float32, INT8 PTQ, QAT INT8) were profiled in Edge Impulse Studio with the EON Compiler for the Arduino Nicla Vision (Cortex-M7 and Cortex-M4 cores). This step was done in the Edge Impulse web UI, not in a notebook.
 
 ## License
 

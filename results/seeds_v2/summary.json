@@ -1,0 +1,184 @@
+{
+  "table": [
+    {
+      "config": "config1_merged",
+      "model": "teacher",
+      "runs": 3,
+      "values": [
+        0.5975,
+        0.6144,
+        0.6143
+      ],
+      "mean": 0.6087631238,
+      "sd": 0.0097122604
+    },
+    {
+      "config": "config1_merged",
+      "model": "kd",
+      "runs": 3,
+      "values": [
+        0.583,
+        0.5855,
+        0.584
+      ],
+      "mean": 0.5841780057,
+      "sd": 0.0012755265
+    },
+    {
+      "config": "config1_merged",
+      "model": "nokd",
+      "runs": 3,
+      "values": [
+        0.5717,
+        0.5877,
+        0.599
+      ],
+      "mean": 0.5861398005,
+      "sd": 0.0137466343
+    },
+    {
+      "config": "config1_merged",
+      "model": "random_forest",
+      "runs": 3,
+      "values": [
+        0.7268,
+        0.7267,
+        0.7263
+      ],
+      "mean": 0.7266047962,
+      "sd": 0.0002880496
+    },
+    {
+      "config": "config2_cicids2017",
+      "model": "teacher",
+      "runs": 3,
+      "values": [
+        0.8121,
+        0.8123,
+        0.7815
+      ],
+      "mean": 0.8019545235,
+      "sd": 0.017720281
+    },
+    {
+      "config": "config2_cicids2017",
+      "model": "kd",
+      "runs": 3,
+      "values": [
+        0.7181,
+        0.769,
+        0.7362
+      ],
+      "mean": 0.7410885667,
+      "sd": 0.0257799033
+    },
+    {
+      "config": "config2_cicids2017",
+      "model": "nokd",
+      "runs": 3,
+      "values": [
+        0.7536,
+        0.7556,
+        0.7806
+      ],
+      "mean": 0.7632993106,
+      "sd": 0.0150560116
+    },
+    {
+      "config": "config2_cicids2017",
+      "model": "random_forest",
+      "runs": 3,
+      "values": [
+        0.9648,
+        0.9643,
+        0.9636
+      ],
+      "mean": 0.9642466291,
+      "sd": 0.0006399703
+    },
+    {
+      "config": "config3_ciciot2023",
+      "model": "teacher",
+      "runs": 3,
+      "values": [
+        0.6262,
+        0.5941,
+        0.6087
+      ],
+      "mean": 0.609650061,
+      "sd": 0.0160614624
+    },
+    {
+      "config": "config3_ciciot2023",
+      "model": "kd",
+      "runs": 3,
+      "values": [
+        0.5974,
+        0.5902,
+        0.5901
+      ],
+      "mean": 0.5925680822,
+      "sd": 0.0041576409
+    },
+    {
+      "config": "config3_ciciot2023",
+      "model": "nokd",
+      "runs": 3,
+      "values": [
+        0.5961,
+        0.5988,
+        0.5885
+      ],
+      "mean": 0.5944546183,
+      "sd": 0.0053002532
+    },
+    {
+      "config": "config3_ciciot2023",
+      "model": "random_forest",
+      "runs": 3,
+      "values": [
+        0.6942,
+        0.6942,
+        0.6941
+      ],
+      "mean": 0.694159034,
+      "sd": 6.41363e-05
+    },
+    {
+      "config": "cross CICIDS2017 -> CIC-IoT2023",
+      "model": "teacher",
+      "runs": 3,
+      "values": [
+        0.0218,
+        0.0227,
+        0.0187
+      ],
+      "mean": 0.0210402506,
+      "sd": 0.0020964929
+    },
+    {
+      "config": "cross CIC-IoT2023 -> CICIDS2017",
+      "model": "teacher",
+      "runs": 3,
+      "values": [
+        0.0388,
+        0.0211,
+        0.004
+      ],
+      "mean": 0.0212849263,
+      "sd": 0.0173649453
+    },
+    {
+      "config": "config1_merged",
+      "model": "teacher_sqrtweights",
+      "runs": 3,
+      "values": [
+        0.7008,
+        0.6953,
+        0.6959
+      ],
+      "mean": 0.6973312725,
+      "sd": 0.0030308578
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "config1_merged": {
+    "invalid_removed": {
+      "cicids2017": {
+        "records": 2497933,
+        "removed_negative_time_or_header": 2910,
+        "by_class": {
+          "BENIGN": 2722,
+          "DoS": 163,
+          "DDoS": 19,
+          "BruteForce": 6
+        },
+        "columns_checked": [
+          "Flow Duration",
+          "Flow IAT Mean",
+          "Flow IAT Std",
+          "Flow IAT Max",
+          "Flow IAT Min",
+          "Fwd IAT Total",
+          "Fwd IAT Mean",
+          "Fwd IAT Std",
+          "Fwd IAT Max",
+          "Fwd IAT Min",
+          "Bwd IAT Total",
+          "Bwd IAT Mean",
+          "Bwd IAT Std",
+          "Bwd IAT Max",
+          "Bwd IAT Min",
+          "Fwd Header Length",
+          "Bwd Header Length"
+        ]
+      },
+      "ciciot2023": {
+        "records": 20701052,
+        "removed_negative_time_or_header": 2,
+        "by_class": {
+          "DDoS": 1,
+          "DoS": 1
+        },
+        "columns_checked": [
+          "Header_Length",
+          "IAT"
+        ]
+      }
+    },
+    "dedup_majority": {
+      "records_in": 23196073,
+      "unique_vectors": 14105068,
+      "duplicate_records_removed": 9091005,
+      "vectors_with_conflicting_labels": 485659,
+      "records_in_conflicting_vectors": 5199946,
+      "vectors_resolved_by_majority": 302131,
+      "tie_vectors_removed": 183528,
+      "records_out": 13921540,
+      "vectors_present_in_both_datasets": 0
+    },
+    "dedup_after_scaling": {
+      "train": {
+        "records_in": 8909785,
+        "unique_vectors": 8904702,
+        "duplicate_records_removed": 5083,
+        "vectors_with_conflicting_labels": 51,
+        "records_in_conflicting_vectors": 103,
+        "vectors_resolved_by_majority": 1,
+        "tie_vectors_removed": 50,
+        "records_out": 8904652,
+        "removed_seen_in_earlier_split": 0
+      },
+      "val": {
+        "records_in": 2227447,
+        "unique_vectors": 2224907,
+        "duplicate_records_removed": 235,
+        "vectors_with_conflicting_labels": 2,
+        "records_in_conflicting_vectors": 4,
+        "vectors_resolved_by_majority": 0,
+        "tie_vectors_removed": 2,
+        "records_out": 2224905,
+        "removed_seen_in_earlier_split": 2305
+      },
+      "test": {
+        "records_in": 2784308,
+        "unique_vectors": 2780514,
+        "duplicate_records_removed": 368,
+        "vectors_with_conflicting_labels": 1,
+        "records_in_conflicting_vectors": 2,
+        "vectors_resolved_by_majority": 0,
+        "tie_vectors_removed": 1,
+        "records_out": 2780513,
+        "removed_seen_in_earlier_split": 3426
+      }
+    },
+    "overlap_before_final": {
+      "val": 0.1035,
+      "test": 0.103
+    },
+    "overlap_after": {
+      "val": 0.0,
+      "test": 0.0
+    }
+  },
+  "config2_cicids2017": {
+    "invalid_removed": {
+      "records": 2497933,
+      "removed_negative_time_or_header": 2910,
+      "by_class": {
+        "BENIGN": 2722,
+        "DoS": 163,
+        "DDoS": 19,
+        "BruteForce": 6
+      },
+      "columns_checked": [
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Total",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Max",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd Header Length",
+        "Bwd Header Length"
+      ]
+    },
+    "dedup_majority": {
+      "records_in": 2495023,
+      "unique_vectors": 2494305,
+      "duplicate_records_removed": 718,
+      "vectors_with_conflicting_labels": 718,
+      "records_in_conflicting_vectors": 1436,
+      "vectors_resolved_by_majority": 0,
+      "tie_vectors_removed": 718,
+      "records_out": 2493587
+    },
+    "dedup_after_scaling": {
+      "train": {
+        "records_in": 1595895,
+        "unique_vectors": 1595841,
+        "duplicate_records_removed": 54,
+        "vectors_with_conflicting_labels": 0,
+        "records_in_conflicting_vectors": 0,
+        "vectors_resolved_by_majority": 0,
+        "tie_vectors_removed": 0,
+        "records_out": 1595841,
+        "removed_seen_in_earlier_split": 0
+      },
+      "val": {
+        "records_in": 398974,
+        "unique_vectors": 398933,
+        "duplicate_records_removed": 3,
+        "vectors_with_conflicting_labels": 0,
+        "records_in_conflicting_vectors": 0,
+        "vectors_resolved_by_majority": 0,
+        "tie_vectors_removed": 0,
+        "records_out": 398933,
+        "removed_seen_in_earlier_split": 38
+      },
+      "test": {
+        "records_in": 498718,
+        "unique_vectors": 498669,
+        "duplicate_records_removed": 4,
+        "vectors_with_conflicting_labels": 0,
+        "records_in_conflicting_vectors": 0,
+        "vectors_resolved_by_majority": 0,
+        "tie_vectors_removed": 0,
+        "records_out": 498669,
+        "removed_seen_in_earlier_split": 45
+      }
+    },
+    "overlap_before_final": {
+      "val": 0.0095,
+      "test": 0.0074
+    },
+    "overlap_after": {
+      "val": 0.0,
+      "test": 0.0
+    }
+  },
+  "config3_ciciot2023": {
+    "invalid_removed": {
+      "records": 20701052,
+      "removed_negative_time_or_header": 2,
+      "by_class": {
+        "DDoS": 1,
+        "DoS": 1
+      },
+      "columns_checked": [
+        "Header_Length",
+        "IAT"
+      ]
+    },
+    "dedup_majority": {
+      "records_in": 20701050,
+      "unique_vectors": 20008905,
+      "duplicate_records_removed": 692145,
+      "vectors_with_conflicting_labels": 512300,
+      "records_in_conflicting_vectors": 1118644,
+      "vectors_resolved_by_majority": 93573,
+      "tie_vectors_removed": 418727,
+      "records_out": 19590178
+    },
+    "dedup_after_scaling": {
+      "train": {
+        "records_in": 12537713,
+        "unique_vectors": 12537713,
+        "duplicate_records_removed": 0,
+        "vectors_with_conflicting_labels": 0,
+        "records_in_conflicting_vectors": 0,
+        "vectors_resolved_by_majority": 0,
+        "tie_vectors_removed": 0,
+        "records_out": 12537713,
+        "removed_seen_in_earlier_split": 0
+      },
+      "val": {
+        "records_in": 3134429,
+        "unique_vectors": 3134429,
+        "duplicate_records_removed": 0,
+        "vectors_with_conflicting_labels": 0,
+        "records_in_conflicting_vectors": 0,
+        "vectors_resolved_by_majority": 0,
+        "tie_vectors_removed": 0,
+        "records_out": 3134429,
+        "removed_seen_in_earlier_split": 0
+      },
+      "test": {
+        "records_in": 3918036,
+        "unique_vectors": 3918036,
+        "duplicate_records_removed": 0,
+        "vectors_with_conflicting_labels": 0,
+        "records_in_conflicting_vectors": 0,
+        "vectors_resolved_by_majority": 0,
+        "tie_vectors_removed": 0,
+        "records_out": 3918036,
+        "removed_seen_in_earlier_split": 0
+      }
+    },
+    "overlap_before_final": {
+      "val": 0.0,
+      "test": 0.0
+    },
+    "overlap_after": {
+      "val": 0.0,
+      "test": 0.0
+    }
+  }
+}

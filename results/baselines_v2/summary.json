@@ -1,0 +1,89 @@
+{
+  "classical": [
+    {
+      "model": "cart",
+      "chosen": {
+        "max_leaf_nodes": 1024
+      },
+      "stored_values": 3070,
+      "f1_default": 0.6304703623163362,
+      "f1_tuned": 0.7230258571780466,
+      "fa_tuned": 0.09577888021546155,
+      "p90_ms": 0.12780399997609493,
+      "flash_kb": 50.2
+    },
+    {
+      "model": "random_forest_shallow",
+      "chosen": {
+        "n_estimators": 20,
+        "max_depth": 8
+      },
+      "stored_values": 12146,
+      "f1_default": 0.6015518274914686,
+      "f1_tuned": 0.6830896564082898,
+      "fa_tuned": 0.16799964835656644,
+      "p90_ms": 16.18237530001352,
+      "flash_kb": 198.5
+    },
+    {
+      "model": "logistic_regression",
+      "chosen": {
+        "C": 10.0
+      },
+      "stored_values": 112,
+      "f1_default": 0.46202803038716433,
+      "f1_tuned": 0.5288887073923043,
+      "fa_tuned": 0.27469346083071766,
+      "p90_ms": 0.11244699994676922,
+      "flash_kb": 0.5
+    }
+  ],
+  "compiled": {
+    "cart": {
+      "host_agreement_with_python": 1.0,
+      "checked_records": 20000,
+      "text_bytes": 51448,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "flash_kb": 50.2,
+      "static_ram_bytes": 0
+    },
+    "random_forest_shallow": {
+      "host_agreement_with_python": 1.0,
+      "checked_records": 20000,
+      "text_bytes": 203284,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "flash_kb": 198.5,
+      "static_ram_bytes": 0
+    },
+    "logistic_regression": {
+      "host_agreement_with_python": 1.0,
+      "checked_records": 20000,
+      "text_bytes": 532,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "flash_kb": 0.5,
+      "static_ram_bytes": 0
+    },
+    "xgboost_compact_100x4_config1_merged": {
+      "host_agreement_with_python": 1.0,
+      "checked_records": 20000,
+      "text_bytes": 268000,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "flash_kb": 261.7,
+      "static_ram_bytes": 0
+    },
+    "xgboost_compact_20x3_config1_merged": {
+      "host_agreement_with_python": 1.0,
+      "checked_records": 20000,
+      "text_bytes": 27612,
+      "data_bytes": 0,
+      "bss_bytes": 0,
+      "flash_kb": 27.0,
+      "static_ram_bytes": 0
+    }
+  },
+  "budgets_csv": "results/false_alarm_budgets.csv"
+}

@@ -1,0 +1,19 @@
+pair,cls,diffs,consistent
+SkyShield - MLP-T,Macro F1,-0.004 / +0.004 / +0.003,not consistent
+SkyShield - MLP-T,BENIGN,-0.006 / -0.004 / -0.004,MLP better
+SkyShield - MLP-T,Botnet,-0.000 / +0.001 / +0.000,not consistent
+SkyShield - MLP-T,BruteForce,+0.011 / +0.011 / +0.011,SkyShield better
+SkyShield - MLP-T,DDoS,+0.000 / -0.006 / -0.007,not consistent
+SkyShield - MLP-T,DoS,-0.000 / +0.004 / +0.004,not consistent
+SkyShield - MLP-T,PortScan,-0.007 / +0.008 / +0.001,not consistent
+SkyShield - MLP-T,Spoofing,-0.027 / +0.015 / +0.003,not consistent
+SkyShield - MLP-T,WebAttack,-0.005 / +0.002 / +0.012,not consistent
+SkyShield-Mini - MLP-S,Macro F1,+0.017 / -0.006 / +0.008,not consistent
+SkyShield-Mini - MLP-S,BENIGN,+0.009 / -0.012 / +0.002,not consistent
+SkyShield-Mini - MLP-S,Botnet,+0.000 / +0.000 / +0.001,SkyShield better
+SkyShield-Mini - MLP-S,BruteForce,+0.004 / +0.004 / +0.008,not consistent
+SkyShield-Mini - MLP-S,DDoS,-0.005 / -0.009 / +0.034,not consistent
+SkyShield-Mini - MLP-S,DoS,+0.018 / +0.004 / -0.053,not consistent
+SkyShield-Mini - MLP-S,PortScan,+0.009 / -0.002 / +0.001,not consistent
+SkyShield-Mini - MLP-S,Spoofing,+0.125 / +0.004 / +0.070,SkyShield better
+SkyShield-Mini - MLP-S,WebAttack,-0.025 / -0.033 / +0.002,not consistent

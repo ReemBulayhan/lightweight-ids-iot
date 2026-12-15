@@ -1,0 +1,562 @@
+{
+  "teacher": {
+    "keras_float32": 0.5975025108684932,
+    "dynamic_range_weights_only": {
+      "macro_f1": 0.598992846222819,
+      "agreement": 0.9875657612347494
+    },
+    "full_int8_per_channel": {
+      "macro_f1": 0.5173548385004052,
+      "agreement": 0.7815007831795066
+    },
+    "full_int8_per_tensor": {
+      "macro_f1": 0.5160500407420782,
+      "agreement": 0.7957153226766985
+    },
+    "layers": [
+      {
+        "op_name": "EXPAND_DIMS",
+        "tensor_name": "Model_E_1/conv1d_1/convolution/ExpandDims",
+        "scale": 0.003921569,
+        "rmse/scale": 0.23775961720163652,
+        "max_abs_error": 0.0017778053
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Model_E_1/flatten_1/Reshape",
+        "scale": 0.003921569,
+        "rmse/scale": 0.23775961720163652,
+        "max_abs_error": 0.0017778053
+      },
+      {
+        "op_name": "CONV_2D",
+        "tensor_name": "Model_E_1/conv1d_1/Relu;Model_E_1/conv1d_1/BiasAdd;Model_E_1/conv1d_1/convolution/Squeeze;Model_E_1/conv1d_1/Squeeze;Model_E_1/conv1d_1/convolution1",
+        "scale": 0.029572535,
+        "rmse/scale": 0.17695035381827778,
+        "max_abs_error": 0.0150696365
+      },
+      {
+        "op_name": "MUL",
+        "tensor_name": "Model_E_1/batch_normalization_1/batchnorm/mul_1;Model_E_1/conv1d_1/convolution/Squeeze;Model_E_1/conv1d_1/Relu;Model_E_1/conv1d_1/BiasAdd;Model_E_1/conv1d_1/Squeeze;Model_E_1/batch_normalization_1/batchnorm/mul",
+        "scale": 0.034047205,
+        "rmse/scale": 0.17633940649485239,
+        "max_abs_error": 0.021121792
+      },
+      {
+        "op_name": "ADD",
+        "tensor_name": "Model_E_1/batch_normalization_1/batchnorm/add_1;Model_E_1/conv1d_1/convolution/Squeeze;Model_E_1/batch_normalization_1/batchnorm/mul_1;Model_E_1/conv1d_1/Relu;Model_E_1/conv1d_1/BiasAdd;Model_E_1/conv1d_1/Squeeze;Model_E_1/batch_normalization_1/batchnorm/mul;Model_E_1/batch_normalization_1/batchnorm/sub",
+        "scale": 0.031831335,
+        "rmse/scale": 0.3071706083262997,
+        "max_abs_error": 0.017318409
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Model_E_1/batch_normalization_1/batchnorm/add_1;Model_E_1/conv1d_1/convolution/Squeeze;Model_E_1/batch_normalization_1/batchnorm/mul_1;Model_E_1/conv1d_1/Relu;Model_E_1/conv1d_1/BiasAdd;Model_E_1/conv1d_1/Squeeze;Model_E_1/batch_normalization_1/batchnorm/mul;Model_E_1/batch_normalization_1/batchnorm/sub1",
+        "scale": 0.031831335,
+        "rmse/scale": 2.873609306173043e-06,
+        "max_abs_error": 2.5761128e-07
+      },
+      {
+        "op_name": "MEAN",
+        "tensor_name": "Model_E_1/global_average_pooling1d_1/Mean",
+        "scale": 0.0068612886,
+        "rmse/scale": 0.2910675036769496,
+        "max_abs_error": 0.0034840556
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Model_E_1/reshape_1/Reshape",
+        "scale": 0.0068612886,
+        "rmse/scale": 1.5601782179298018e-06,
+        "max_abs_error": 3.1918287e-08
+      },
+      {
+        "op_name": "EXPAND_DIMS",
+        "tensor_name": "Model_E_1/conv1d_1_2/convolution/ExpandDims",
+        "scale": 0.0068612886,
+        "rmse/scale": 1.5601782179298018e-06,
+        "max_abs_error": 3.1918287e-08
+      },
+      {
+        "op_name": "CONV_2D",
+        "tensor_name": "Model_E_1/conv1d_1_2/convolution1",
+        "scale": 0.011085289,
+        "rmse/scale": 0.2968558507668557,
+        "max_abs_error": 0.006418329
+      },
+      {
+        "op_name": "LOGISTIC",
+        "tensor_name": "Model_E_1/conv1d_1_2/Sigmoid;Model_E_1/conv1d_1_2/convolution/Squeeze1",
+        "scale": 0.00390625,
+        "rmse/scale": 0.2929235184275923,
+        "max_abs_error": 0.0019322315
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Model_E_1/conv1d_1_2/Sigmoid;Model_E_1/conv1d_1_2/convolution/Squeeze2",
+        "scale": 0.00390625,
+        "rmse/scale": 0.0,
+        "max_abs_error": 0.0
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Model_E_1/reshape_1_2/Reshape",
+        "scale": 0.00390625,
+        "rmse/scale": 0.0,
+        "max_abs_error": 0.0
+      },
+      {
+        "op_name": "MUL",
+        "tensor_name": "Model_E_1/multiply_1/Mul",
+        "scale": 0.0192574,
+        "rmse/scale": 0.2879704055632322,
+        "max_abs_error": 0.010216991
+      },
+      {
+        "op_name": "EXPAND_DIMS",
+        "tensor_name": "Model_E_1/conv1d_2_1/convolution/ExpandDims",
+        "scale": 0.0192574,
+        "rmse/scale": 3.7181479175610404e-06,
+        "max_abs_error": 1.7362834e-07
+      },
+      {
+        "op_name": "CONV_2D",
+        "tensor_name": "Model_E_1/conv1d_2_1/Relu;Model_E_1/conv1d_2_1/BiasAdd;Model_E_1/conv1d_2_1/convolution/Squeeze;Model_E_1/conv1d_2_1/Squeeze;Model_E_1/conv1d_2_1/convolution1",
+        "scale": 0.09621415,
+        "rmse/scale": 0.14409324408535995,
+        "max_abs_error": 0.052238967
+      },
+      {
+        "op_name": "MUL",
+        "tensor_name": "Model_E_1/batch_normalization_1_2/batchnorm/mul_1;Model_E_1/conv1d_2_1/convolution/Squeeze;Model_E_1/conv1d_2_1/Relu;Model_E_1/conv1d_2_1/BiasAdd;Model_E_1/conv1d_2_1/Squeeze;Model_E_1/batch_normalization_1_2/batchnorm/mul",
+        "scale": 0.10158344,
+        "rmse/scale": 0.3501944625194209,
+        "max_abs_error": 0.38181323
+      },
+      {
+        "op_name": "ADD",
+        "tensor_name": "Model_E_1/batch_normalization_1_2/batchnorm/add_1;Model_E_1/conv1d_2_1/convolution/Squeeze;Model_E_1/batch_normalization_1_2/batchnorm/mul_1;Model_E_1/conv1d_2_1/Relu;Model_E_1/conv1d_2_1/BiasAdd;Model_E_1/conv1d_2_1/Squeeze;Model_E_1/batch_normalization_1_2/batchnorm/mul;Model_E_1/batch_normalization_1_2/batchnorm/sub",
+        "scale": 0.10136224,
+        "rmse/scale": 0.28391599931974976,
+        "max_abs_error": 0.053018127
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Model_E_1/batch_normalization_1_2/batchnorm/add_1;Model_E_1/conv1d_2_1/convolution/Squeeze;Model_E_1/batch_normalization_1_2/batchnorm/mul_1;Model_E_1/conv1d_2_1/Relu;Model_E_1/conv1d_2_1/BiasAdd;Model_E_1/conv1d_2_1/Squeeze;Model_E_1/batch_normalization_1_2/batchnorm/mul;Model_E_1/batch_normalization_1_2/batchnorm/sub1",
+        "scale": 0.10136224,
+        "rmse/scale": 1.7192679986926527e-06,
+        "max_abs_error": 9.4509124e-07
+      },
+      {
+        "op_name": "MEAN",
+        "tensor_name": "Model_E_1/global_average_pooling1d_1_2/Mean",
+        "scale": 0.01906447,
+        "rmse/scale": 0.28937544844045265,
+        "max_abs_error": 0.010168255
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Model_E_1/reshape_2_1/Reshape",
+        "scale": 0.01906447,
+        "rmse/scale": 1.6616451334423319e-06,
+        "max_abs_error": 8.133054e-08
+      },
+      {
+        "op_name": "EXPAND_DIMS",
+        "tensor_name": "Model_E_1/conv1d_3_1/convolution/ExpandDims",
+        "scale": 0.01906447,
+        "rmse/scale": 1.6616451334423319e-06,
+        "max_abs_error": 8.133054e-08
+      },
+      {
+        "op_name": "CONV_2D",
+        "tensor_name": "Model_E_1/conv1d_3_1/convolution1",
+        "scale": 0.058247197,
+        "rmse/scale": 0.304418744275799,
+        "max_abs_error": 0.038586274
+      },
+      {
+        "op_name": "LOGISTIC",
+        "tensor_name": "Model_E_1/conv1d_3_1/Sigmoid;Model_E_1/conv1d_3_1/convolution/Squeeze1",
+        "scale": 0.00390625,
+        "rmse/scale": 0.3043490859706991,
+        "max_abs_error": 0.002007485
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Model_E_1/conv1d_3_1/Sigmoid;Model_E_1/conv1d_3_1/convolution/Squeeze2",
+        "scale": 0.00390625,
+        "rmse/scale": 0.0,
+        "max_abs_error": 0.0
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Model_E_1/reshape_3_1/Reshape",
+        "scale": 0.00390625,
+        "rmse/scale": 0.0,
+        "max_abs_error": 0.0
+      },
+      {
+        "op_name": "MUL",
+        "tensor_name": "Model_E_1/multiply_1_2/Mul",
+        "scale": 0.100272775,
+        "rmse/scale": 0.28878239314192866,
+        "max_abs_error": 0.050225966
+      },
+      {
+        "op_name": "MEAN",
+        "tensor_name": "Model_E_1/global_average_pooling1d_2_1/Mean",
+        "scale": 0.017736904,
+        "rmse/scale": 0.2937590079065444,
+        "max_abs_error": 0.009140743
+      },
+      {
+        "op_name": "FULLY_CONNECTED",
+        "tensor_name": "Model_E_1/dense_1/MatMul;Model_E_1/dense_1/Relu;Model_E_1/dense_1/BiasAdd",
+        "scale": 0.017736904,
+        "rmse/scale": 0.2231108750937486,
+        "max_abs_error": 0.010147497
+      },
+      {
+        "op_name": "CONCATENATION",
+        "tensor_name": "Model_E_1/concatenate_1/concat",
+        "scale": 0.017736904,
+        "rmse/scale": 1.932345260039954e-06,
+        "max_abs_error": 8.508563e-08
+      },
+      {
+        "op_name": "FULLY_CONNECTED",
+        "tensor_name": "Model_E_1/dense_1_2/MatMul;Model_E_1/dense_1_2/Relu;Model_E_1/dense_1_2/BiasAdd",
+        "scale": 0.021275455,
+        "rmse/scale": 1.3744927253824282,
+        "max_abs_error": 0.059356235
+      },
+      {
+        "op_name": "FULLY_CONNECTED",
+        "tensor_name": "Model_E_1/dense_2_1/MatMul;Model_E_1/dense_2_1/BiasAdd",
+        "scale": 0.20607059,
+        "rmse/scale": 0.7638420614942557,
+        "max_abs_error": 0.1679472
+      },
+      {
+        "op_name": "SOFTMAX",
+        "tensor_name": "StatefulPartitionedCall_1:0",
+        "scale": 0.00390625,
+        "rmse/scale": 0.25114273263146597,
+        "max_abs_error": 0.0021808876
+      }
+    ],
+    "float_worst_1_layers": {
+      "macro_f1": 0.5175107473126743,
+      "agreement": 0.7803479249675829
+    },
+    "float_worst_3_layers": {
+      "macro_f1": 0.518779214517721,
+      "agreement": 0.7832581615844272
+    },
+    "float_worst_5_layers": {
+      "macro_f1": 0.519512506248434,
+      "agreement": 0.7809955930702659
+    },
+    "float_ops_MUL": {
+      "macro_f1": 0.5194966911151473,
+      "agreement": 0.7817776489333252
+    },
+    "float_ops_LOGISTIC": {
+      "macro_f1": 0.517978440407737,
+      "agreement": 0.7814819059690189
+    },
+    "float_ops_MUL_LOGISTIC": {
+      "macro_f1": 0.5194966911151473,
+      "agreement": 0.7817776489333252
+    },
+    "float_ops_MEAN": {
+      "macro_f1": 0.517978440407737,
+      "agreement": 0.7814819059690189
+    },
+    "float_ops_CONCATENATION": {
+      "macro_f1": 0.517978440407737,
+      "agreement": 0.7814819059690189
+    }
+  },
+  "student_kd": {
+    "keras_float32": 0.5828486306611554,
+    "dynamic_range_weights_only": {
+      "macro_f1": 0.5856496229624042,
+      "agreement": 0.9662282209802217
+    },
+    "full_int8_per_channel": {
+      "macro_f1": 0.3930134289039363,
+      "agreement": 0.565687074279576
+    },
+    "full_int8_per_tensor": {
+      "macro_f1": 0.3914756314297979,
+      "agreement": 0.5565878093671415
+    },
+    "layers": [
+      {
+        "op_name": "EXPAND_DIMS",
+        "tensor_name": "Student_E_div4_1/conv1d_1/convolution/ExpandDims",
+        "scale": 0.003921569,
+        "rmse/scale": 0.23775961720163652,
+        "max_abs_error": 0.0017778053
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Student_E_div4_1/flatten_1/Reshape",
+        "scale": 0.003921569,
+        "rmse/scale": 0.23775961720163652,
+        "max_abs_error": 0.0017778053
+      },
+      {
+        "op_name": "CONV_2D",
+        "tensor_name": "Student_E_div4_1/conv1d_1/Relu;Student_E_div4_1/conv1d_1/BiasAdd;Student_E_div4_1/conv1d_1/convolution/Squeeze;Student_E_div4_1/conv1d_1/Squeeze;Student_E_div4_1/conv1d_1/convolution1",
+        "scale": 0.03442351,
+        "rmse/scale": 0.19127664243155942,
+        "max_abs_error": 0.01742925
+      },
+      {
+        "op_name": "MUL",
+        "tensor_name": "Student_E_div4_1/batch_normalization_1/batchnorm/mul_1;Student_E_div4_1/conv1d_1/convolution/Squeeze;Student_E_div4_1/conv1d_1/Relu;Student_E_div4_1/conv1d_1/BiasAdd;Student_E_div4_1/conv1d_1/Squeeze;Student_E_div4_1/batch_normalization_1/batchnorm/mul",
+        "scale": 0.03912196,
+        "rmse/scale": 0.2367622094177135,
+        "max_abs_error": 0.044480063
+      },
+      {
+        "op_name": "ADD",
+        "tensor_name": "Student_E_div4_1/batch_normalization_1/batchnorm/add_1;Student_E_div4_1/conv1d_1/convolution/Squeeze;Student_E_div4_1/batch_normalization_1/batchnorm/mul_1;Student_E_div4_1/conv1d_1/Relu;Student_E_div4_1/conv1d_1/BiasAdd;Student_E_div4_1/conv1d_1/Squeeze;Student_E_div4_1/batch_normalization_1/batchnorm/mul;Student_E_div4_1/batch_normalization_1/batchnorm/sub",
+        "scale": 0.03678903,
+        "rmse/scale": 0.3234495887322575,
+        "max_abs_error": 0.019828476
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Student_E_div4_1/batch_normalization_1/batchnorm/add_1;Student_E_div4_1/conv1d_1/convolution/Squeeze;Student_E_div4_1/batch_normalization_1/batchnorm/mul_1;Student_E_div4_1/conv1d_1/Relu;Student_E_div4_1/conv1d_1/BiasAdd;Student_E_div4_1/conv1d_1/Squeeze;Student_E_div4_1/batch_normalization_1/batchnorm/mul;Student_E_div4_1/batch_normalization_1/batchnorm/sub1",
+        "scale": 0.03678903,
+        "rmse/scale": 4.0616667633821874e-06,
+        "max_abs_error": 3.733635e-07
+      },
+      {
+        "op_name": "MEAN",
+        "tensor_name": "Student_E_div4_1/global_average_pooling1d_1/Mean",
+        "scale": 0.008834862,
+        "rmse/scale": 0.266078712272197,
+        "max_abs_error": 0.0040280065
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Student_E_div4_1/reshape_1/Reshape",
+        "scale": 0.008834862,
+        "rmse/scale": 2.985001694106466e-06,
+        "max_abs_error": 5.2955002e-08
+      },
+      {
+        "op_name": "EXPAND_DIMS",
+        "tensor_name": "Student_E_div4_1/conv1d_1_2/convolution/ExpandDims",
+        "scale": 0.008834862,
+        "rmse/scale": 2.985001694106466e-06,
+        "max_abs_error": 5.2955002e-08
+      },
+      {
+        "op_name": "CONV_2D",
+        "tensor_name": "Student_E_div4_1/conv1d_1_2/convolution1",
+        "scale": 0.009636874,
+        "rmse/scale": 0.3320952638896084,
+        "max_abs_error": 0.006025831
+      },
+      {
+        "op_name": "LOGISTIC",
+        "tensor_name": "Student_E_div4_1/conv1d_1_2/Sigmoid;Student_E_div4_1/conv1d_1_2/convolution/Squeeze1",
+        "scale": 0.00390625,
+        "rmse/scale": 0.2860194069163839,
+        "max_abs_error": 0.0018100514
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Student_E_div4_1/conv1d_1_2/Sigmoid;Student_E_div4_1/conv1d_1_2/convolution/Squeeze2",
+        "scale": 0.00390625,
+        "rmse/scale": 0.0,
+        "max_abs_error": 0.0
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Student_E_div4_1/reshape_1_2/Reshape",
+        "scale": 0.00390625,
+        "rmse/scale": 0.0,
+        "max_abs_error": 0.0
+      },
+      {
+        "op_name": "MUL",
+        "tensor_name": "Student_E_div4_1/multiply_1/Mul",
+        "scale": 0.026119955,
+        "rmse/scale": 0.28508960732554395,
+        "max_abs_error": 0.01537847
+      },
+      {
+        "op_name": "EXPAND_DIMS",
+        "tensor_name": "Student_E_div4_1/conv1d_2_1/convolution/ExpandDims",
+        "scale": 0.026119955,
+        "rmse/scale": 3.4418902669331085e-06,
+        "max_abs_error": 2.040863e-07
+      },
+      {
+        "op_name": "CONV_2D",
+        "tensor_name": "Student_E_div4_1/conv1d_2_1/Relu;Student_E_div4_1/conv1d_2_1/BiasAdd;Student_E_div4_1/conv1d_2_1/convolution/Squeeze;Student_E_div4_1/conv1d_2_1/Squeeze;Student_E_div4_1/conv1d_2_1/convolution1",
+        "scale": 0.31211853,
+        "rmse/scale": 0.15446595350371728,
+        "max_abs_error": 0.15903763
+      },
+      {
+        "op_name": "MUL",
+        "tensor_name": "Student_E_div4_1/batch_normalization_1_2/batchnorm/mul_1;Student_E_div4_1/conv1d_2_1/convolution/Squeeze;Student_E_div4_1/conv1d_2_1/Relu;Student_E_div4_1/conv1d_2_1/BiasAdd;Student_E_div4_1/conv1d_2_1/Squeeze;Student_E_div4_1/batch_normalization_1_2/batchnorm/mul",
+        "scale": 0.32979083,
+        "rmse/scale": 0.19681208511785542,
+        "max_abs_error": 0.3404564
+      },
+      {
+        "op_name": "ADD",
+        "tensor_name": "Student_E_div4_1/batch_normalization_1_2/batchnorm/add_1;Student_E_div4_1/conv1d_2_1/convolution/Squeeze;Student_E_div4_1/batch_normalization_1_2/batchnorm/mul_1;Student_E_div4_1/conv1d_2_1/Relu;Student_E_div4_1/conv1d_2_1/BiasAdd;Student_E_div4_1/conv1d_2_1/Squeeze;Student_E_div4_1/batch_normalization_1_2/batchnorm/mul;Student_E_div4_1/batch_normalization_1_2/batchnorm/sub",
+        "scale": 0.32790238,
+        "rmse/scale": 0.3071529108726848,
+        "max_abs_error": 0.17182875
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Student_E_div4_1/batch_normalization_1_2/batchnorm/add_1;Student_E_div4_1/conv1d_2_1/convolution/Squeeze;Student_E_div4_1/batch_normalization_1_2/batchnorm/mul_1;Student_E_div4_1/conv1d_2_1/Relu;Student_E_div4_1/conv1d_2_1/BiasAdd;Student_E_div4_1/conv1d_2_1/Squeeze;Student_E_div4_1/batch_normalization_1_2/batchnorm/mul;Student_E_div4_1/batch_normalization_1_2/batchnorm/sub1",
+        "scale": 0.32790238,
+        "rmse/scale": 3.1671944453840295e-06,
+        "max_abs_error": 1.66893e-06
+      },
+      {
+        "op_name": "MEAN",
+        "tensor_name": "Student_E_div4_1/global_average_pooling1d_1_2/Mean",
+        "scale": 0.040699385,
+        "rmse/scale": 0.9352672039788826,
+        "max_abs_error": 0.078502014
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Student_E_div4_1/reshape_2_1/Reshape",
+        "scale": 0.040699385,
+        "rmse/scale": 1.5582139405728587e-06,
+        "max_abs_error": 1.5760958e-07
+      },
+      {
+        "op_name": "EXPAND_DIMS",
+        "tensor_name": "Student_E_div4_1/conv1d_3_1/convolution/ExpandDims",
+        "scale": 0.040699385,
+        "rmse/scale": 1.5582139405728587e-06,
+        "max_abs_error": 1.5760958e-07
+      },
+      {
+        "op_name": "CONV_2D",
+        "tensor_name": "Student_E_div4_1/conv1d_3_1/convolution1",
+        "scale": 0.13772097,
+        "rmse/scale": 0.3128805295592685,
+        "max_abs_error": 0.0774619
+      },
+      {
+        "op_name": "LOGISTIC",
+        "tensor_name": "Student_E_div4_1/conv1d_3_1/Sigmoid;Student_E_div4_1/conv1d_3_1/convolution/Squeeze1",
+        "scale": 0.00390625,
+        "rmse/scale": 0.3555098093949026,
+        "max_abs_error": 0.0028716126
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Student_E_div4_1/conv1d_3_1/Sigmoid;Student_E_div4_1/conv1d_3_1/convolution/Squeeze2",
+        "scale": 0.00390625,
+        "rmse/scale": 0.0,
+        "max_abs_error": 0.0
+      },
+      {
+        "op_name": "RESHAPE",
+        "tensor_name": "Student_E_div4_1/reshape_3_1/Reshape",
+        "scale": 0.00390625,
+        "rmse/scale": 0.0,
+        "max_abs_error": 0.0
+      },
+      {
+        "op_name": "MUL",
+        "tensor_name": "Student_E_div4_1/multiply_1_2/Mul",
+        "scale": 0.3278464,
+        "rmse/scale": 0.24845848025664702,
+        "max_abs_error": 0.16181293
+      },
+      {
+        "op_name": "MEAN",
+        "tensor_name": "Student_E_div4_1/global_average_pooling1d_2_1/Mean",
+        "scale": 0.030136423,
+        "rmse/scale": 0.6893894313668336,
+        "max_abs_error": 0.022317406
+      },
+      {
+        "op_name": "FULLY_CONNECTED",
+        "tensor_name": "Student_E_div4_1/dense_1/MatMul;Student_E_div4_1/dense_1/Relu;Student_E_div4_1/dense_1/BiasAdd",
+        "scale": 0.030136423,
+        "rmse/scale": 0.2639964144502664,
+        "max_abs_error": 0.019146267
+      },
+      {
+        "op_name": "CONCATENATION",
+        "tensor_name": "Student_E_div4_1/concatenate_1/concat",
+        "scale": 0.030136423,
+        "rmse/scale": 1.9385255208858796e-06,
+        "max_abs_error": 1.3071299e-07
+      },
+      {
+        "op_name": "FULLY_CONNECTED",
+        "tensor_name": "Student_E_div4_1/dense_1_2/MatMul;Student_E_div4_1/dense_1_2/Relu;Student_E_div4_1/dense_1_2/BiasAdd",
+        "scale": 0.22933835,
+        "rmse/scale": 0.2834197393377855,
+        "max_abs_error": 0.14284135
+      },
+      {
+        "op_name": "FULLY_CONNECTED",
+        "tensor_name": "Student_E_div4_1/dense_2_1/MatMul;Student_E_div4_1/dense_2_1/BiasAdd",
+        "scale": 3.8976164,
+        "rmse/scale": 0.29869406132523046,
+        "max_abs_error": 1.8363901
+      },
+      {
+        "op_name": "SOFTMAX",
+        "tensor_name": "StatefulPartitionedCall_1:0",
+        "scale": 0.00390625,
+        "rmse/scale": 0.24168654132160525,
+        "max_abs_error": 0.0019060919
+      }
+    ],
+    "float_worst_1_layers": {
+      "macro_f1": 0.3930679868913155,
+      "agreement": 0.5657715722693778
+    },
+    "float_worst_3_layers": {
+      "macro_f1": 0.3930679868913155,
+      "agreement": 0.5657715722693778
+    },
+    "float_worst_5_layers": {
+      "macro_f1": 0.39704282313912187,
+      "agreement": 0.5611691285695344
+    },
+    "float_ops_MUL": {
+      "macro_f1": 0.39520381424530415,
+      "agreement": 0.5681509997056055
+    },
+    "float_ops_LOGISTIC": {
+      "macro_f1": 0.3930679868913155,
+      "agreement": 0.5657715722693778
+    },
+    "float_ops_MUL_LOGISTIC": {
+      "macro_f1": 0.39520381424530415,
+      "agreement": 0.5681509997056055
+    },
+    "float_ops_MEAN": {
+      "macro_f1": 0.3930679868913155,
+      "agreement": 0.5657715722693778
+    },
+    "float_ops_CONCATENATION": {
+      "macro_f1": 0.3930679868913155,
+      "agreement": 0.5657715722693778
+    }
+  }
+}

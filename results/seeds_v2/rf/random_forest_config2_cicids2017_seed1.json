@@ -1,0 +1,8 @@
+{
+  "run": "random_forest_config2_cicids2017_seed1",
+  "seed": 1,
+  "macro_f1": 0.9643171368585671,
+  "accuracy": 0.9992038807305046,
+  "false_alarm_rate": 0.000314224457781509,
+  "train_minutes": 0.76
+}

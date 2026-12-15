@@ -1,0 +1,118 @@
+{
+  "preprocessing_only": {
+    "p50_ms": 0.013799999578623101,
+    "p90_ms": 0.01405180009896867,
+    "mean_ms": 0.014201981453965118
+  },
+  "SkyShield-IDS": {
+    "inference_only": {
+      "p50_ms": 0.061117499626561766,
+      "p90_ms": 0.07489909976357012,
+      "mean_ms": 0.06409194334811019
+    },
+    "end_to_end": {
+      "p50_ms": 0.08685350030646077,
+      "p90_ms": 0.09949339964805404,
+      "mean_ms": 0.09353137595979888
+    },
+    "tflite_float32_bytes": 190216
+  },
+  "SkyShield-IDS-S": {
+    "inference_only": {
+      "p50_ms": 0.01723849982226966,
+      "p90_ms": 0.018002799879468512,
+      "mean_ms": 0.01783282421374821
+    },
+    "end_to_end": {
+      "p50_ms": 0.03499200010992354,
+      "p90_ms": 0.042395200216560625,
+      "mean_ms": 0.03782363381077403
+    },
+    "tflite_float32_bytes": 28184
+  },
+  "cart": {
+    "inference_only": {
+      "p50_ms": 0.005585000053542899,
+      "p90_ms": 0.009908400261338102,
+      "mean_ms": 0.007485190445244427
+    },
+    "end_to_end": {
+      "p50_ms": 0.021108500277478015,
+      "p90_ms": 0.025288800134148914,
+      "mean_ms": 0.023081057626939128
+    }
+  },
+  "random_forest_shallow": {
+    "inference_only": {
+      "p50_ms": 0.006755999947927194,
+      "p90_ms": 0.00786279961175751,
+      "mean_ms": 0.007618177715329466
+    },
+    "end_to_end": {
+      "p50_ms": 0.03095500005656504,
+      "p90_ms": 0.0443318998804898,
+      "mean_ms": 0.03489357812558325
+    }
+  },
+  "logistic_regression": {
+    "inference_only": {
+      "p50_ms": 0.005778500053565949,
+      "p90_ms": 0.00986340028248378,
+      "mean_ms": 0.008043194345219717
+    },
+    "end_to_end": {
+      "p50_ms": 0.02091999976983061,
+      "p90_ms": 0.022400300167646492,
+      "mean_ms": 0.022224223632072437
+    }
+  },
+  "xgboost_compact_100x4_config1_merged": {
+    "inference_only": {
+      "p50_ms": 0.033838499803096056,
+      "p90_ms": 0.039631800154893426,
+      "mean_ms": 0.03353686426166291
+    },
+    "end_to_end": {
+      "p50_ms": 0.04999999964638846,
+      "p90_ms": 0.058065499706572155,
+      "mean_ms": 0.050741140626087144
+    }
+  },
+  "xgboost_compact_20x3_config1_merged": {
+    "inference_only": {
+      "p50_ms": 0.008864499704941409,
+      "p90_ms": 0.010428100085846381,
+      "mean_ms": 0.009478629890757873
+    },
+    "end_to_end": {
+      "p50_ms": 0.025548999929014826,
+      "p90_ms": 0.04132429930905347,
+      "mean_ms": 0.02952322947091801
+    }
+  },
+  "domain-aware (teacher size)": {
+    "inference_only": {
+      "p50_ms": 0.07482550017812173,
+      "p90_ms": 0.0939132001803955,
+      "mean_ms": 0.08340062109990498
+    },
+    "end_to_end": {
+      "p50_ms": 0.11648050030999002,
+      "p90_ms": 0.1478443999985757,
+      "mean_ms": 0.12863190918377398
+    }
+  },
+  "domain-aware (student size)": {
+    "inference_only": {
+      "p50_ms": 0.024796500383672537,
+      "p90_ms": 0.03129810011159862,
+      "mean_ms": 0.026507096674954767
+    },
+    "end_to_end": {
+      "p50_ms": 0.04633749995264225,
+      "p90_ms": 0.057027199636650046,
+      "mean_ms": 0.04981663672332104
+    }
+  },
+  "_note": "single-stream on 2 CPU(s), 1024 timed queries after 100 warm-up; TFLite float32 with 1 thread; C models compiled with gcc -O2 and called through ctypes; preprocessing in numpy; flow completion and feature extraction excluded"
+}

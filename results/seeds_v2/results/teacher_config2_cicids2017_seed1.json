@@ -1,0 +1,381 @@
+{
+  "run": "teacher_config2_cicids2017_seed1",
+  "kind": "teacher",
+  "data": "config2_cicids2017",
+  "seed": 1,
+  "class_weights_mode": "standard",
+  "epochs": 33,
+  "best_epoch": 28,
+  "train_minutes": 19.9,
+  "params": 50382,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 0.3296,
+      "val_loss": 0.23435,
+      "val_acc": 0.92778,
+      "val_macro_f1": 0.63897
+    },
+    {
+      "epoch": 2,
+      "loss": 0.09281,
+      "val_loss": 0.177,
+      "val_acc": 0.94146,
+      "val_macro_f1": 0.66971
+    },
+    {
+      "epoch": 3,
+      "loss": 0.06535,
+      "val_loss": 0.11902,
+      "val_acc": 0.9573,
+      "val_macro_f1": 0.7066
+    },
+    {
+      "epoch": 4,
+      "loss": 0.05348,
+      "val_loss": 0.10969,
+      "val_acc": 0.96295,
+      "val_macro_f1": 0.73059
+    },
+    {
+      "epoch": 5,
+      "loss": 0.04629,
+      "val_loss": 0.09061,
+      "val_acc": 0.9698,
+      "val_macro_f1": 0.77982
+    },
+    {
+      "epoch": 6,
+      "loss": 0.04045,
+      "val_loss": 0.09217,
+      "val_acc": 0.96986,
+      "val_macro_f1": 0.75762
+    },
+    {
+      "epoch": 7,
+      "loss": 0.03695,
+      "val_loss": 0.0922,
+      "val_acc": 0.9702,
+      "val_macro_f1": 0.75435
+    },
+    {
+      "epoch": 8,
+      "loss": 0.03453,
+      "val_loss": 0.12972,
+      "val_acc": 0.96267,
+      "val_macro_f1": 0.72815
+    },
+    {
+      "epoch": 9,
+      "loss": 0.03316,
+      "val_loss": 0.08518,
+      "val_acc": 0.97363,
+      "val_macro_f1": 0.77767
+    },
+    {
+      "epoch": 10,
+      "loss": 0.02982,
+      "val_loss": 0.08439,
+      "val_acc": 0.97393,
+      "val_macro_f1": 0.77876
+    },
+    {
+      "epoch": 11,
+      "loss": 0.02854,
+      "val_loss": 0.07988,
+      "val_acc": 0.97551,
+      "val_macro_f1": 0.80305
+    },
+    {
+      "epoch": 12,
+      "loss": 0.02689,
+      "val_loss": 0.07558,
+      "val_acc": 0.97611,
+      "val_macro_f1": 0.79773
+    },
+    {
+      "epoch": 13,
+      "loss": 0.02716,
+      "val_loss": 0.08167,
+      "val_acc": 0.97424,
+      "val_macro_f1": 0.76798
+    },
+    {
+      "epoch": 14,
+      "loss": 0.02574,
+      "val_loss": 0.07765,
+      "val_acc": 0.97537,
+      "val_macro_f1": 0.78938
+    },
+    {
+      "epoch": 15,
+      "loss": 0.02427,
+      "val_loss": 0.09281,
+      "val_acc": 0.97237,
+      "val_macro_f1": 0.75087
+    },
+    {
+      "epoch": 16,
+      "loss": 0.02474,
+      "val_loss": 0.07072,
+      "val_acc": 0.97815,
+      "val_macro_f1": 0.81126
+    },
+    {
+      "epoch": 17,
+      "loss": 0.02434,
+      "val_loss": 0.07699,
+      "val_acc": 0.97759,
+      "val_macro_f1": 0.79683
+    },
+    {
+      "epoch": 18,
+      "loss": 0.02312,
+      "val_loss": 0.07531,
+      "val_acc": 0.97654,
+      "val_macro_f1": 0.77604
+    },
+    {
+      "epoch": 19,
+      "loss": 0.02241,
+      "val_loss": 0.06789,
+      "val_acc": 0.9784,
+      "val_macro_f1": 0.80981
+    },
+    {
+      "epoch": 20,
+      "loss": 0.02202,
+      "val_loss": 0.07216,
+      "val_acc": 0.97832,
+      "val_macro_f1": 0.81408
+    },
+    {
+      "epoch": 21,
+      "loss": 0.02174,
+      "val_loss": 0.08684,
+      "val_acc": 0.97477,
+      "val_macro_f1": 0.75886
+    },
+    {
+      "epoch": 22,
+      "loss": 0.02207,
+      "val_loss": 0.06898,
+      "val_acc": 0.97841,
+      "val_macro_f1": 0.80997
+    },
+    {
+      "epoch": 23,
+      "loss": 0.02073,
+      "val_loss": 0.11434,
+      "val_acc": 0.97089,
+      "val_macro_f1": 0.74256
+    },
+    {
+      "epoch": 24,
+      "loss": 0.02081,
+      "val_loss": 0.06584,
+      "val_acc": 0.9787,
+      "val_macro_f1": 0.81323
+    },
+    {
+      "epoch": 25,
+      "loss": 0.0203,
+      "val_loss": 0.06493,
+      "val_acc": 0.97798,
+      "val_macro_f1": 0.79143
+    },
+    {
+      "epoch": 26,
+      "loss": 0.02098,
+      "val_loss": 0.0638,
+      "val_acc": 0.97833,
+      "val_macro_f1": 0.79716
+    },
+    {
+      "epoch": 27,
+      "loss": 0.0204,
+      "val_loss": 0.07201,
+      "val_acc": 0.97782,
+      "val_macro_f1": 0.80044
+    },
+    {
+      "epoch": 28,
+      "loss": 0.021,
+      "val_loss": 0.06001,
+      "val_acc": 0.97896,
+      "val_macro_f1": 0.8112
+    },
+    {
+      "epoch": 29,
+      "loss": 0.02094,
+      "val_loss": 0.06352,
+      "val_acc": 0.97915,
+      "val_macro_f1": 0.81621
+    },
+    {
+      "epoch": 30,
+      "loss": 0.02041,
+      "val_loss": 0.06404,
+      "val_acc": 0.9795,
+      "val_macro_f1": 0.81623
+    },
+    {
+      "epoch": 31,
+      "loss": 0.02009,
+      "val_loss": 0.06246,
+      "val_acc": 0.97938,
+      "val_macro_f1": 0.81128
+    },
+    {
+      "epoch": 32,
+      "loss": 0.01949,
+      "val_loss": 0.08013,
+      "val_acc": 0.97571,
+      "val_macro_f1": 0.76229
+    },
+    {
+      "epoch": 33,
+      "loss": 0.01987,
+      "val_loss": 0.07408,
+      "val_acc": 0.97718,
+      "val_macro_f1": 0.77849
+    }
+  ],
+  "tests": {
+    "own": {
+      "macro_f1": 0.8122672458533888,
+      "accuracy": 0.9790141356290445,
+      "weighted_f1": 0.9876533363914164,
+      "per_class": {
+        "BENIGN": {
+          "precision": 0.9999528971944082,
+          "recall": 0.9749514764923849,
+          "f1": 0.9872939333488355,
+          "support": 413717,
+          "fpr": 0.0002236557114605895
+        },
+        "Botnet": {
+          "precision": 0.04006591822020805,
+          "recall": 0.9974358974358974,
+          "f1": 0.07703733042875532,
+          "support": 390,
+          "fpr": 0.018704380477603914
+        },
+        "BruteForce": {
+          "precision": 0.9343926191696565,
+          "recall": 0.9967195188627666,
+          "f1": 0.9645502645502646,
+          "support": 1829,
+          "fpr": 0.0002576282102890266
+        },
+        "DDoS": {
+          "precision": 0.9978942442676649,
+          "recall": 0.9997265304527875,
+          "f1": 0.9988095470424074,
+          "support": 25597,
+          "fpr": 0.00011414752934014273
+        },
+        "DoS": {
+          "precision": 0.9883527454242929,
+          "recall": 0.9981644735141284,
+          "f1": 0.9932343786175495,
+          "support": 38681,
+          "fpr": 0.000989156238858405
+        },
+        "PortScan": {
+          "precision": 0.9962940428121024,
+          "recall": 0.999223344058582,
+          "f1": 0.9977565434150395,
+          "support": 18026,
+          "fpr": 0.00013939659997128846
+        },
+        "WebAttack": {
+          "precision": 0.5023584905660378,
+          "recall": 0.993006993006993,
+          "f1": 0.6671887235708692,
+          "support": 429,
+          "fpr": 0.0008469813744380218
+        }
+      },
+      "confusion_matrix": [
+        [
+          403354,
+          9320,
+          128,
+          53,
+          434,
+          67,
+          361
+        ],
+        [
+          1,
+          389,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1823,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          25590,
+          2,
+          0,
+          0
+        ],
+        [
+          12,
+          0,
+          0,
+          1,
+          38610,
+          0,
+          58
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          10,
+          18012,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          426
+        ]
+      ],
+      "labels": [
+        "BENIGN",
+        "Botnet",
+        "BruteForce",
+        "DDoS",
+        "DoS",
+        "PortScan",
+        "WebAttack"
+      ],
+      "test_rows": 498669,
+      "predicted_outside_labels": 0,
+      "inference_seconds": 4.29,
+      "inference_ms_per_1000": 8.599,
+      "false_alarm_rate": 0.025048523507615106
+    }
+  }
+}

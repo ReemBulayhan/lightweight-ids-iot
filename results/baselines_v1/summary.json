@@ -1,0 +1,76 @@
+{
+  "baselines": [
+    {
+      "config": "config1_merged",
+      "method": "xgboost",
+      "macro_f1": 0.6854952830492171,
+      "accuracy": 0.8358335314382633,
+      "false_alarm": 0.1440619212118911,
+      "model_kb": 162413.9,
+      "p90_ms": 10.16261580000446,
+      "cicids": 0.8402503307455433,
+      "iot": 0.6439765696575159,
+      "iot7": 0.6182520010299006
+    },
+    {
+      "config": "config2_cicids2017",
+      "method": "xgboost",
+      "macro_f1": 0.9696500619066338,
+      "accuracy": 0.9993923825222742,
+      "false_alarm": 0.0005801066912889397,
+      "model_kb": 10526.5,
+      "p90_ms": 1.6661816000123508,
+      "cicids": null,
+      "iot": null,
+      "iot7": null
+    },
+    {
+      "config": "config3_ciciot2023",
+      "method": "xgboost",
+      "macro_f1": 0.7015241362748149,
+      "accuracy": 0.8293423031335088,
+      "false_alarm": 0.154566263505732,
+      "model_kb": 162272.9,
+      "p90_ms": 10.036165600013192,
+      "cicids": null,
+      "iot": null,
+      "iot7": null
+    },
+    {
+      "config": "config1_merged",
+      "method": "random_forest",
+      "macro_f1": 0.7268233023601582,
+      "accuracy": 0.8703073857234258,
+      "false_alarm": 0.0469743679908573,
+      "model_kb": 2357817.5,
+      "p90_ms": 6.044813399967097,
+      "cicids": 0.8293833264273849,
+      "iot": 0.6530628611109782,
+      "iot7": 0.6246513841045366
+    },
+    {
+      "config": "config2_cicids2017",
+      "method": "random_forest",
+      "macro_f1": 0.9648484257561988,
+      "accuracy": 0.9992199234361872,
+      "false_alarm": 0.00030697312414040834,
+      "model_kb": 34214.8,
+      "p90_ms": 5.8666658999300125,
+      "cicids": null,
+      "iot": null,
+      "iot7": null
+    },
+    {
+      "config": "config3_ciciot2023",
+      "method": "random_forest",
+      "macro_f1": 0.6942089940950547,
+      "accuracy": 0.8705269681034069,
+      "false_alarm": 0.10528856032839062,
+      "model_kb": 2499348.7,
+      "p90_ms": 6.074846800083833,
+      "cicids": null,
+      "iot": null,
+      "iot7": null
+    }
+  ]
+}

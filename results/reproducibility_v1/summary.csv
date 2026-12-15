@@ -1,0 +1,10 @@
+model,inference_p90_ms,end_to_end_p90_ms,static_ram_bytes,flash_kb
+SkyShield-IDS,0.0749,0.0995,,
+SkyShield-IDS-S,0.018,0.0424,,
+cart,0.0099,0.0253,116.0,50.2
+random_forest_shallow,0.0079,0.0443,124.0,198.5
+logistic_regression,0.0099,0.0224,72.0,0.5
+xgboost_compact_100x4_config1_merged,0.0396,0.0581,108.0,261.7
+xgboost_compact_20x3_config1_merged,0.0104,0.0413,108.0,27.0
+domain-aware (teacher size),0.0939,0.1478,,
+domain-aware (student size),0.0313,0.057,,

@@ -1,0 +1,252 @@
+{
+  "features": [
+    "fin_flag",
+    "rst_flag",
+    "psh_flag",
+    "ack_flag",
+    "ece_flag",
+    "min_pkt_len",
+    "max_pkt_len",
+    "mean_pkt_len",
+    "pkt_variance",
+    "pkt_std",
+    "iat_mean",
+    "total_size",
+    "header_length"
+  ],
+  "train_min": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.10837208463954084,
+    0.0,
+    0.0
+  ],
+  "train_max": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    7306.0,
+    43506.0,
+    9430.2998046875,
+    127834928.0,
+    11306.4111328125,
+    78612000000.0,
+    53001716.0,
+    60.0
+  ],
+  "log_features": [
+    "min_pkt_len",
+    "max_pkt_len",
+    "mean_pkt_len",
+    "pkt_variance",
+    "pkt_std",
+    "iat_mean",
+    "total_size"
+  ],
+  "wide_range_threshold": 1000,
+  "classes": [
+    "BENIGN",
+    "Botnet",
+    "BruteForce",
+    "DDoS",
+    "DoS",
+    "PortScan",
+    "Spoofing",
+    "WebAttack"
+  ],
+  "invalid_removed": {
+    "cicids2017": {
+      "records": 2497933,
+      "removed_negative_time_or_header": 2910,
+      "by_class": {
+        "BENIGN": 2722,
+        "DoS": 163,
+        "DDoS": 19,
+        "BruteForce": 6
+      },
+      "columns_checked": [
+        "Flow Duration",
+        "Flow IAT Mean",
+        "Flow IAT Std",
+        "Flow IAT Max",
+        "Flow IAT Min",
+        "Fwd IAT Total",
+        "Fwd IAT Mean",
+        "Fwd IAT Std",
+        "Fwd IAT Max",
+        "Fwd IAT Min",
+        "Bwd IAT Total",
+        "Bwd IAT Mean",
+        "Bwd IAT Std",
+        "Bwd IAT Max",
+        "Bwd IAT Min",
+        "Fwd Header Length",
+        "Bwd Header Length"
+      ]
+    },
+    "ciciot2023": {
+      "records": 20701052,
+      "removed_negative_time_or_header": 2,
+      "by_class": {
+        "DDoS": 1,
+        "DoS": 1
+      },
+      "columns_checked": [
+        "Header_Length",
+        "IAT"
+      ]
+    }
+  },
+  "dedup_majority": {
+    "records_in": 23196073,
+    "unique_vectors": 14105068,
+    "duplicate_records_removed": 9091005,
+    "vectors_with_conflicting_labels": 485659,
+    "records_in_conflicting_vectors": 5199946,
+    "vectors_resolved_by_majority": 302131,
+    "tie_vectors_removed": 183528,
+    "records_out": 13921540,
+    "vectors_present_in_both_datasets": 0
+  },
+  "dedup_after_scaling": {
+    "train": {
+      "records_in": 8909785,
+      "unique_vectors": 8904702,
+      "duplicate_records_removed": 5083,
+      "vectors_with_conflicting_labels": 51,
+      "records_in_conflicting_vectors": 103,
+      "vectors_resolved_by_majority": 1,
+      "tie_vectors_removed": 50,
+      "records_out": 8904652,
+      "removed_seen_in_earlier_split": 0
+    },
+    "val": {
+      "records_in": 2227447,
+      "unique_vectors": 2224907,
+      "duplicate_records_removed": 235,
+      "vectors_with_conflicting_labels": 2,
+      "records_in_conflicting_vectors": 4,
+      "vectors_resolved_by_majority": 0,
+      "tie_vectors_removed": 2,
+      "records_out": 2224905,
+      "removed_seen_in_earlier_split": 2305
+    },
+    "test": {
+      "records_in": 2784308,
+      "unique_vectors": 2780514,
+      "duplicate_records_removed": 368,
+      "vectors_with_conflicting_labels": 1,
+      "records_in_conflicting_vectors": 2,
+      "vectors_resolved_by_majority": 0,
+      "tie_vectors_removed": 1,
+      "records_out": 2780513,
+      "removed_seen_in_earlier_split": 3426
+    }
+  },
+  "overlap_before_final": {
+    "val": 0.1035,
+    "test": 0.103
+  },
+  "overlap_after": {
+    "val": 0.0,
+    "test": 0.0
+  },
+  "class_counts": {
+    "train": {
+      "BENIGN": 1606255,
+      "Botnet": 999664,
+      "BruteForce": 12596,
+      "DDoS": 3961184,
+      "DoS": 1636324,
+      "PortScan": 405457,
+      "Spoofing": 267135,
+      "WebAttack": 16037
+    },
+    "val": {
+      "BENIGN": 400735,
+      "Botnet": 249916,
+      "BruteForce": 3150,
+      "DDoS": 989992,
+      "DoS": 408957,
+      "PortScan": 101365,
+      "Spoofing": 66784,
+      "WebAttack": 4006
+    },
+    "test": {
+      "BENIGN": 500507,
+      "Botnet": 312395,
+      "BruteForce": 3936,
+      "DDoS": 1237343,
+      "DoS": 511148,
+      "PortScan": 126705,
+      "Spoofing": 83480,
+      "WebAttack": 4999
+    }
+  },
+  "source_counts": {
+    "train": {
+      "CIC-IoT2023": 7748159,
+      "CICIDS2017": 1156493
+    },
+    "val": {
+      "CIC-IoT2023": 1937041,
+      "CICIDS2017": 287864
+    },
+    "test": {
+      "CIC-IoT2023": 2421300,
+      "CICIDS2017": 359213
+    }
+  },
+  "mapping": {
+    "fin_flag": [
+      "FIN Flag Count",
+      "fin_flag_number"
+    ],
+    "rst_flag": [
+      "RST Flag Count",
+      "rst_flag_number"
+    ],
+    "psh_flag": [
+      "PSH Flag Count",
+      "psh_flag_number"
+    ],
+    "ack_flag": [
+      "ACK Flag Count",
+      "ack_flag_number"
+    ],
+    "ece_flag": [
+      "ECE Flag Count",
+      "ece_flag_number"
+    ],
+    "min_pkt_len": [
+      "Min Packet Length",
+      "Min"
+    ],
+    "max_pkt_len": [
+      "Max Packet Length",
+      "Max"
+    ],
+    "mean_pkt_len": [
+      "Packet Length Mean",
+      "AVG"
+    ],
+    "pkt_variance": [
+      "Packet Length Variance",
+      "Variance"
+    ],
+    "pkt_std": [
+      "Packet Length Std",
+      "Std"
+    ]
+  }
+}

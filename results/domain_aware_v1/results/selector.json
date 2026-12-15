@@ -1,0 +1,19 @@
+{
+  "max_depth": 2,
+  "nodes": 7,
+  "leaves": 4,
+  "stored_values": 10,
+  "test_accuracy": 0.9981938584714404,
+  "val_accuracy": 0.9981707084122693,
+  "test_misrouted": 5022,
+  "test_misrouted_by_class": {
+    "BENIGN": 1521,
+    "Botnet": 189,
+    "BruteForce": 0,
+    "DDoS": 335,
+    "DoS": 56,
+    "PortScan": 12,
+    "Spoofing": 2908,
+    "WebAttack": 1
+  }
+}

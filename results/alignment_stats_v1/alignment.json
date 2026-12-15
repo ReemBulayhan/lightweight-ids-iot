@@ -1,0 +1,50 @@
+{
+  "none": {
+    "origin_xgb_acc": 0.9999914721102782,
+    "origin_xgb_bal_acc": 0.9999844783712423,
+    "origin_tree1_acc": 0.9897361285531174,
+    "origin_tree2_acc": 0.9992143218121543,
+    "xgb_CICIDS2017_to_CICIDS2017_macro_f1": 0.7550204978003016,
+    "xgb_CICIDS2017_to_CIC-IoT2023_macro_f1": 0.02284103641429023,
+    "relative_drop_CICIDS2017": 0.9697477929661036,
+    "xgb_CIC-IoT2023_to_CIC-IoT2023_macro_f1": 0.6077746771403909,
+    "xgb_CIC-IoT2023_to_CICIDS2017_macro_f1": 0.006382464756704306,
+    "relative_drop_CIC-IoT2023": 0.9894986332982247
+  },
+  "standard": {
+    "origin_xgb_acc": 1.0,
+    "origin_xgb_bal_acc": 1.0,
+    "origin_tree1_acc": 0.9977983213405249,
+    "origin_tree2_acc": 0.9999551358845071,
+    "xgb_CICIDS2017_to_CICIDS2017_macro_f1": 0.7550204978003016,
+    "xgb_CICIDS2017_to_CIC-IoT2023_macro_f1": 0.022899833753189842,
+    "relative_drop_CICIDS2017": 0.969669917810302,
+    "xgb_CIC-IoT2023_to_CIC-IoT2023_macro_f1": 0.6077746771403909,
+    "xgb_CIC-IoT2023_to_CICIDS2017_macro_f1": 0.03731955877068369,
+    "relative_drop_CIC-IoT2023": 0.9385963907771314
+  },
+  "quantile": {
+    "origin_xgb_acc": 0.9999977753331161,
+    "origin_xgb_bal_acc": 0.9999975386958723,
+    "origin_tree1_acc": 0.933955201882958,
+    "origin_tree2_acc": 0.933955201882958,
+    "xgb_CICIDS2017_to_CICIDS2017_macro_f1": 0.7556181744942271,
+    "xgb_CICIDS2017_to_CIC-IoT2023_macro_f1": 0.02397978789015157,
+    "relative_drop_CICIDS2017": 0.9682646755999451,
+    "xgb_CIC-IoT2023_to_CIC-IoT2023_macro_f1": 0.6073391810798313,
+    "xgb_CIC-IoT2023_to_CICIDS2017_macro_f1": 0.040965345070174033,
+    "relative_drop_CIC-IoT2023": 0.9325494775467329
+  },
+  "coral": {
+    "origin_xgb_acc": 0.999997033777488,
+    "origin_xgb_bal_acc": 0.9999947548322593,
+    "origin_tree1_acc": 0.9635258448821353,
+    "origin_tree2_acc": 0.9999551358845071,
+    "xgb_CICIDS2017_to_CICIDS2017_macro_f1": 0.7863884974104373,
+    "xgb_CICIDS2017_to_CIC-IoT2023_macro_f1": 0.01694516751479617,
+    "relative_drop_CICIDS2017": 0.978451913309266,
+    "xgb_CIC-IoT2023_to_CIC-IoT2023_macro_f1": 0.6077746771403909,
+    "xgb_CIC-IoT2023_to_CICIDS2017_macro_f1": 0.010090563901595564,
+    "relative_drop_CIC-IoT2023": 0.9833975249691675
+  }
+}

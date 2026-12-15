@@ -1,0 +1,47 @@
+{
+  "cart": {
+    "host_agreement_with_python": 1.0,
+    "checked_records": 20000,
+    "text_bytes": 51448,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 50.2,
+    "static_ram_bytes": 0
+  },
+  "random_forest_shallow": {
+    "host_agreement_with_python": 1.0,
+    "checked_records": 20000,
+    "text_bytes": 203284,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 198.5,
+    "static_ram_bytes": 0
+  },
+  "logistic_regression": {
+    "host_agreement_with_python": 1.0,
+    "checked_records": 20000,
+    "text_bytes": 532,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 0.5,
+    "static_ram_bytes": 0
+  },
+  "xgboost_compact_100x4_config1_merged": {
+    "host_agreement_with_python": 1.0,
+    "checked_records": 20000,
+    "text_bytes": 268000,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 261.7,
+    "static_ram_bytes": 0
+  },
+  "xgboost_compact_20x3_config1_merged": {
+    "host_agreement_with_python": 1.0,
+    "checked_records": 20000,
+    "text_bytes": 27612,
+    "data_bytes": 0,
+    "bss_bytes": 0,
+    "flash_kb": 27.0,
+    "static_ram_bytes": 0
+  }
+}

@@ -1,0 +1,19 @@
+model,setting,macro_f1_8,macro_f1_7_merged
+CART,default,0.6305,0.6455
+CART,tuned,0.723,0.7465
+CNN-S,default,0.5831,0.6029
+CNN-S,tuned,0.675,0.6974
+CNN-T,default,0.5976,0.6125
+CNN-T,tuned,0.681,0.7016
+CNN-T perm1,default,0.6058,0.6203
+CNN-T perm1,tuned,0.7014,0.7226
+CNN-T perm2,default,0.6094,0.6275
+CNN-T perm2,tuned,0.6995,0.7206
+DA-student,default,0.5763,0.5901
+DA-student,tuned,0.6421,0.6606
+DA-teacher,default,0.6088,0.6226
+DA-teacher,tuned,0.6911,0.7101
+MLP-T,default,0.6037,0.62
+MLP-T,tuned,0.6854,0.7066
+XGB 100x4,default,0.6398,0.6563
+XGB 100x4,tuned,0.7335,0.7563

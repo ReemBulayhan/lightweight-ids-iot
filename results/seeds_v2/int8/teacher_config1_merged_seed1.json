@@ -1,0 +1,9 @@
+{
+  "model": "teacher_config1_merged_seed1",
+  "config": "config1_merged",
+  "macro_f1_float32": 0.6144493421632808,
+  "macro_f1_int8": 0.5184075748504487,
+  "change": -0.0960417673128321,
+  "agreement": 0.8282068812481725,
+  "int8_kb": 68.6
+}
