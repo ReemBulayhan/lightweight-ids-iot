@@ -33,42 +33,42 @@ The notebooks use Drive paths `/content/drive/MyDrive/Thesis/outputs_v3/`. To ru
 
 ## Notebooks
 
-| # | What it does | Runtime |
-|---|---|---|
-| 01 | clean CSVs, label map, splits | CPU |
-| 02a | feature sets, 13 shared features | CPU |
-| 02b | dedup vectors, label conflicts, final 64/16/20 splits | CPU |
-| 03 | models A-E, timing | GPU |
-| 04 | 3-fold CV of A-E | GPU |
-| 05 | final training + cross-dataset test | GPU |
-| 06 | feature distributions (KS) | CPU |
-| 07 | student with / without KD | GPU |
-| 08 | TFLite fp32 / INT8 PTQ, CPU latency | CPU |
-| 09 | tfmot QAT compatibility check | CPU |
-| 10 | XGBoost / RF baselines, origin test | CPU |
-| 11 | seeds 1-2, F1 early stopping, softened weights | GPU |
-| 12 | decision offsets, INT8 calibration | CPU |
-| 13 | seeds 1-2, configs 2-3, cross-dataset, RF | GPU |
-| 14 | selector + two specialists | GPU |
-| 15 | CART / shallow RF / LR, FA budgets, Cortex-M7 C export | CPU |
-| 16 | shared feature checks | CPU |
-| 17 | per-class P/R/F1 with offsets | CPU |
-| 18 | softened weights: teacher + students, 3 seeds | GPU |
-| 19 | MLP-T / MLP-S, permuted feature order | GPU |
-| 20 | split hashes + manifest, Cortex-M7 RAM, end-to-end latency | CPU |
-| 21 | LR x batch grid, INT8 layer debug | GPU |
-| 22 | per-domain scaling / quantile / CORAL, bootstrap, McNemar, NN distance | GPU |
-| 23 | QAT with Conv2D (1,k) rewrite | GPU |
-| 24 | offsets / budgets / QAT for seeds 1-2, baseline refits | GPU |
-| 25 | model E vs MLP per seed, PTQ / QAT of MLPs | GPU |
-| 26 | QAT INT8 vs MLP INT8 per seed | GPU |
-| 27 | logistic regression to convergence | CPU |
-| 28 | per-source eval, quantile model seeds 1-2 | GPU |
-| 29 | figures: confusion matrix, Macro F1 vs size | CPU |
+| # | What it does | Runtime | Results (`results/`) |
+|---|---|---|---|
+| 01 | clean CSVs, label map, splits | CPU | `data` |
+| 02a | feature sets, 13 shared features | CPU | `features_v2` |
+| 02b | dedup vectors, label conflicts, final 64/16/20 splits | CPU | `features_v3` |
+| 03 | models A-E, timing | GPU | - |
+| 04 | 3-fold CV of A-E | GPU | `ablation` |
+| 05 | final training + cross-dataset test | GPU | `final_training` |
+| 06 | feature distributions (KS) | CPU | `feature_shift` |
+| 07 | student with / without KD | GPU | `knowledge_distillation` |
+| 08 | TFLite fp32 / INT8 PTQ, CPU latency | CPU | `int8_quantization` |
+| 09 | tfmot QAT compatibility check | CPU | - |
+| 10 | XGBoost / RF baselines, origin test | CPU | `baselines_v1` |
+| 11 | seeds 1-2, F1 early stopping, softened weights | GPU | `seeds_v1` |
+| 12 | decision offsets, INT8 calibration | CPU | `posthoc_v1` |
+| 13 | seeds 1-2, configs 2-3, cross-dataset, RF | GPU | `seeds_v2` |
+| 14 | selector + two specialists | GPU | `domain_aware_v1` |
+| 15 | CART / shallow RF / LR, FA budgets, Cortex-M7 C export | CPU | `baselines_v2` |
+| 16 | shared feature checks | CPU | `feature_check_v1` |
+| 17 | per-class P/R/F1 with offsets | CPU | - (prints tables) |
+| 18 | softened weights: teacher + students, 3 seeds | GPU | `softened_v1` |
+| 19 | MLP-T / MLP-S, permuted feature order | GPU | `mlp_v1` |
+| 20 | split hashes + manifest, Cortex-M7 RAM, end-to-end latency | CPU | `reproducibility` |
+| 21 | LR x batch grid, INT8 layer debug | GPU | `hpsearch_v1` |
+| 22 | per-domain scaling / quantile / CORAL, bootstrap, McNemar, NN distance | GPU | `alignment_stats_v1` |
+| 23 | QAT with Conv2D (1,k) rewrite | GPU | `qat_v1` |
+| 24 | offsets / budgets / QAT for seeds 1-2, baseline refits | GPU | `robustness_v1` |
+| 25 | model E vs MLP per seed, PTQ / QAT of MLPs | GPU | `architecture_v1` |
+| 26 | QAT INT8 vs MLP INT8 per seed | GPU | `int8ci_v1` |
+| 27 | logistic regression to convergence | CPU | `logreg_v1` |
+| 28 | per-source eval, quantile model seeds 1-2 | GPU | `source_eval_v1` |
+| 29 | figures: confusion matrix, Macro F1 vs size | CPU | - (`outputs_v3/figures_v1/`) |
 
 `results/reproducibility/manifest.json`: split sizes, class / source counts, SHA-256 of split files, cross-split overlap check.
 
-`results/<folder>/` for notebooks 10-28 uses the same folder names as `outputs_v3/` on Drive (e.g. `baselines_v1` = notebook 10, `baselines_v2` = notebook 15). Logs, checkpoints, predictions and model files are not included.
+Logs, checkpoints, predictions and model files are not in `results/`.
 
 Microcontroller estimates: the six merged `config1_merged` files in `models/tflite/` (teacher and student; float32, INT8 PTQ, QAT INT8) were profiled in Edge Impulse Studio with the EON Compiler for the Arduino Nicla Vision (Cortex-M7 and Cortex-M4 cores). This step was done in the Edge Impulse web UI, not in a notebook.
 
